@@ -1,0 +1,46 @@
+{
+  "mappings": {
+    "com/theunseen/mixin/client/IngameMenuScreenAccessor": {
+      "showPauseMenu": "field_222813_a:Z"
+    },
+    "com/theunseen/mixin/client/DeathScreenAccessor": {
+      "hardcore": "field_213023_c:Z",
+      "causeOfDeath": "field_184871_f:Lnet/minecraft/util/text/ITextComponent;"
+    },
+    "com/theunseen/mixin/client/WorldLoadProgressScreenAccessor": {
+      "progressListener": "field_213040_a:Lnet/minecraft/world/chunk/listener/TrackingChunkStatusListener;"
+    },
+    "com/theunseen/mixin/client/ShaderGroupAccessor": {
+      "passes": "field_148031_d:Ljava/util/List;"
+    },
+    "com/theunseen/mixin/client/HitboxRenderMixin": {
+      "renderHitbox": "Lnet/minecraft/client/renderer/entity/EntityRendererManager;func_229093_a_(Lcom/mojang/blaze3d/matrix/MatrixStack;Lcom/mojang/blaze3d/vertex/IVertexBuilder;Lnet/minecraft/entity/Entity;F)V"
+    },
+    "com/theunseen/mixin/ServerPlayerSleepMixin": {
+      "startSleepInBed": "Lnet/minecraft/entity/player/ServerPlayerEntity;func_213819_a(Lnet/minecraft/util/math/BlockPos;)Lcom/mojang/datafixers/util/Either;"
+    }
+  },
+  "data": {
+    "searge": {
+      "com/theunseen/mixin/client/IngameMenuScreenAccessor": {
+        "showPauseMenu": "field_222813_a:Z"
+      },
+      "com/theunseen/mixin/client/DeathScreenAccessor": {
+        "hardcore": "field_213023_c:Z",
+        "causeOfDeath": "field_184871_f:Lnet/minecraft/util/text/ITextComponent;"
+      },
+      "com/theunseen/mixin/client/WorldLoadProgressScreenAccessor": {
+        "progressListener": "field_213040_a:Lnet/minecraft/world/chunk/listener/TrackingChunkStatusListener;"
+      },
+      "com/theunseen/mixin/client/ShaderGroupAccessor": {
+        "passes": "field_148031_d:Ljava/util/List;"
+      },
+      "com/theunseen/mixin/client/HitboxRenderMixin": {
+        "renderHitbox": "Lnet/minecraft/client/renderer/entity/EntityRendererManager;func_229093_a_(Lcom/mojang/blaze3d/matrix/MatrixStack;Lcom/mojang/blaze3d/vertex/IVertexBuilder;Lnet/minecraft/entity/Entity;F)V"
+      },
+      "com/theunseen/mixin/ServerPlayerSleepMixin": {
+        "startSleepInBed": "Lnet/minecraft/entity/player/ServerPlayerEntity;func_213819_a(Lnet/minecraft/util/math/BlockPos;)Lcom/mojang/datafixers/util/Either;"
+      }
+    }
+  }
+}

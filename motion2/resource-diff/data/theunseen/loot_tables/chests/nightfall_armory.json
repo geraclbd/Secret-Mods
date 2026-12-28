@@ -1,0 +1,105 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "min": 3,
+        "max": 5
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nf74_hunter",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nf12_reaper",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nf90_phantom",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:ammo_armor_piercing",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 16,
+                "max": 36
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:ammo_silver",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 10,
+                "max": 24
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:grenade_flashbang",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:attach_suppressor",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:attach_extended_mag",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nightfall_mk2_chestplate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nightfall_mk2_leggings",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:tactical_backpack",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nightfall_mk2_helmet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nightfall_mk2_boots",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}
