@@ -1,0 +1,26 @@
+[
+  {
+    "id": "XUvmWJbt",
+    "game_versions": [
+      "1.16.5"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "files": [
+      {
+        "id": "PZxPTmNK",
+        "hashes": {
+          "sha1": "dec2858c0327d950e2ae55dcd60be72512a128a1",
+          "sha512": "75fabf471d1c6b30832daa32c145566a281bd8157467c057f24f2b36e839ab49b03e5376654809df36ded2f965c58425f56ca651d5a6a8178d77785bbb5edaef"
+        },
+        "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/XUvmWJbt/notenoughanimations-forge-1.9.3-mc1.16.5.jar",
+        "filename": "notenoughanimations-forge-1.9.3-mc1.16.5.jar",
+        "primary": true,
+        "size": 452985,
+        "file_type": null
+      }
+    ],
+    "version_number": "1.9.3"
+  }
+]

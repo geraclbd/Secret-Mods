@@ -1,0 +1,13 @@
+{
+  "chronicle.theunseen.day_13.omen": "Пастбище на миг опустело. Из тишины донёсся шёпот.",
+  "gui.theunseen.config.voicechat_integration": "Голосовые события на сервере",
+  "command.theunseen.voice.revoked": "Охота по голосу выключена. Мод больше не обрабатывает твой голос.",
+  "command.theunseen.voice.unavailable": "Сервер отключил охоту по голосу или Simple Voice Chat недоступен.",
+  "command.theunseen.voice.granted": "Охота по голосу включена до выхода или возрождения. Отключить можно командой /unseenvoice revoke.",
+  "command.theunseen.voice.active": "Охота по голосу включена до выхода или возрождения.",
+  "command.theunseen.voice.inactive": "Охота по голосу выключена.",
+  "command.theunseen.voice.explain": "С твоего согласия The Unseen измеряет громкость для монстров без записи звука. Включить можно командой /unseenvoice consent, отключить — /unseenvoice revoke.",
+  "command.theunseen.campaign.phase_blocked": "Сейчас действие недоступно. Проверь этап кампании и наличие места для босса.",
+  "message.theunseen.review": "Отсчёт остановлен. В старом сохранении %s тиков, по событиям определён день %s. После резервного копирования оператор может подтвердить день командой /unseen day <1–20>.",
+  "message.theunseen.resumed": "Отсчёт возобновлён с дня %s. Время мира сохранено."
+}

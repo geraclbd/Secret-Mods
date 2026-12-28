@@ -1,0 +1,3 @@
+182 net/minecraft/entity/passive/AnimalEntity.func_145782_y()I
+182 net/minecraftforge/client/event/RenderLivingEvent$Pre.getEntity()Lnet/minecraft/entity/LivingEntity;
+182 net/minecraftforge/client/event/RenderLivingEvent$Pre.setCanceled(Z)V

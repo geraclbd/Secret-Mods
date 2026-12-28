@@ -1,0 +1,112 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Unseen | Бестиарий</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1115;color:#e3edef;--ice:#a6dadc;--gold:#ffce85;font:15px system-ui,Arial,sans-serif}
+main{width:min(1160px,96%);margin:0 auto;padding:24px 12px}header,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{margin-bottom:20px}strong,small,.meta{font:600 12px monospace;letter-spacing:1.6px;color:var(--ice);text-transform:uppercase}strong{font-size:17px;color:#fff}
+section{display:grid;grid-template-columns:235px 1fr;border:1px solid #293941;overflow:hidden;background:#101b22}
+button,select{font:inherit;color:inherit;background:transparent;border:0;padding:9px 13px;border-radius:3px;cursor:pointer}button:hover,button:focus-visible{background:#203640}button[aria-pressed=true]{color:var(--gold);background:#26353b}
+aside{padding:10px;height:680px;overflow:auto;scrollbar-color:#40565e transparent}aside button{display:flex;text-align:left;width:100%;gap:12px;align-items:center}aside button span{font:12px monospace;color:#85acba}aside button[aria-pressed=true]{box-shadow:inset 2px 0 var(--gold)}
+article{min-width:0}#stage{position:relative;isolation:isolate;overflow:hidden;height:540px;background:radial-gradient(ellipse at center,#78959a,#344b56 56%,#132431)}
+#stage:before{content:'';position:absolute;inset:0;background:url('___FOREST___') center/cover;z-index:-1;opacity:.38}
+#stage:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#06131c8c,transparent 25%,transparent 80%,#091620aa)}
+canvas{height:100%;width:100%;display:block;cursor:grab;touch-action:none;filter:drop-shadow(3px 14px 10px #02090a60)}canvas:active{cursor:grabbing}
+h1{font-size:clamp(23px,3vw,34px);line-height:1.1;margin:7px 0;font-weight:580;letter-spacing:-1px}
+.name,#hint{position:absolute;pointer-events:none;left:23px;z-index:2}.name{top:22px}#hint{bottom:17px;font-size:13px;color:#e8f4f4}
+nav{background:#0d1920;height:64px;padding:12px 16px;flex-wrap:wrap}
+nav .row{gap:4px}input{width:118px;accent-color:var(--ice)}footer{font-size:13px;color:#a6b8bf;line-height:1.6;padding:14px 0}select{display:none;background:#14252f;width:100%;padding:14px}
+@media(max-width:850px){section{display:block}aside{display:none}select{display:block}#stage{height:min(68vh,530px)}nav{height:auto;justify-content:center}header{flex-wrap:wrap}.name{left:15px;top:15px}main{padding:14px 4px}button{padding:8px 10px}#hint{font-size:12px;left:12px}}
+.bar{background:#0b141a;display:flex;align-items:center;justify-content:space-between;padding:11px 15px;flex-wrap:wrap;gap:6px}.bar button{font-size:14px}
+#progress{flex:1;min-width:80px}#listen{color:var(--ice);font-weight:550}#gun{color:var(--gold);border:1px solid #53656c}
+iframe{width:100%;height:850px;border:0}nav{height:auto;min-height:64px}nav button{font-size:14px}#hint{font-size:12px}
+@media(max-width:850px){.bar{padding:9px}.bar button{font-size:13px;padding:8px}#stage{height:51vh}header small{display:none}header strong{font-size:15px}}
+</style>
+<main><header><strong>THE UNSEEN</strong><small>CHORUS 1　/　БЕСТИАРИЙ</small><button id="gun">Скорость ×1</button></header><iframe title="Просмотр оружия" sandbox="allow-scripts" hidden></iframe>
+<section><aside></aside><article><select aria-label="Выбор модели"></select>
+<div id="stage"><div class="name"><div class="meta" id="meta"></div><h1></h1></div><canvas aria-label="Вращаемая модель"></canvas><div id="hint">Потяни мышью или пальцем, чтобы повернуть модель</div></div>
+<div class="bar" id="actions"><button>Весь цикл</button><button>Раскрытие</button><button>Фаза I</button><button>Фаза II</button><button>Фаза III</button><button id="listen">Слушать</button></div>
+<nav><button id="play">Пауза</button><input id="progress" type="range" min="0" max="111" value="0" aria-label="Кадр"><div class="row"><input aria-label="Масштаб" id="zoom" type="range" min="0.7" max="2.6" step=".05" value="1"><button id="reset">Сбросить</button></div></nav></article></section>
+<footer>Позы получены из кода 18 моделей на тестовых данных. У Колосса показаны реакции на наблюдение, у Наблюдателя — на взгляд, у Бога ужаса — на заклинания. Смена фаз служит для просмотра движений. Кнопка «Слушать» включает звук монстра. Свет, камера и темп в игре могут отличаться.</footer></main>
+<script>
+const data=___DATA___,q=s=>document.querySelector(s),cv=q('canvas'),ctx=cv.getContext('2d'),{cos,sin}=Math;
+let idx=10,turn=-.4,pitch=.08,imgs=[],rev=0,mode=0,frame=0,box=null,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,last=0;
+let previous=null, fade=0, rate=1;const spans=[[0,111],[0,34],[34,58],[59,84],[85,111]];const audio=new Audio();audio.volume=.35;
+function load(s){return new Promise((ok,no)=>{if(!s)return ok(null);let im=new Image;im.onload=()=>{let b=document.createElement('canvas'),k=b.getContext('2d');b.width=im.width;b.height=im.height;k.drawImage(im,0,0);ok([im.width,k.getImageData(0,0,im.width,im.height).data])};im.onerror=no;im.src=s})}
+function rot([x,y,z],a,b,c){let u=y*cos(a)-z*sin(a),d=y*sin(a)+z*cos(a),v=x*cos(b)+d*sin(b);return [v*cos(c)-u*sin(c),v*sin(c)+u*cos(c),d*cos(b)-x*sin(b)]}
+function draw(){
+ if(!imgs.length)return;
+ let [size,original]=data[idx][1],scale=Math.min(1.22,devicePixelRatio||1),w=cv.width=Math.round(cv.clientWidth*scale),h=cv.height=Math.round(cv.clientHeight*scale);
+ let [start,end]=spans[mode],clip=data[idx][6][start+frame];
+ let parts=original.map(([name,parent,v,boxes],j)=>[name,parent,clip.slice(j*7,j*7+6).map(a=>a*.001),boxes]);
+ let buffer=ctx.createImageData(w,h),pix=buffer.data,Z=new Float32Array(w*h).fill(Infinity),mesh=[],lo=[Infinity,Infinity,Infinity],hi=[-Infinity,-Infinity,-Infinity];
+ function pose(p,k){while(k>=0){let [,parent,[x,y,z,a,b,c]]=parts[k];let size=clip[k*7+6]*.001;p=rot(p.map(x=>x*size),a,b,c);p[0]+=x;p[1]+=y;p[2]+=z;k=parent}return p}
+ for(let k=0;k<parts.length;k++){
+  let [key,par,ps,boxes]=parts[k];
+  let ok=true;for(let j=k;j>=0;j=parts[j][1])if(!clip[j*7+6])ok=false;
+  if(!ok)continue;
+  for(let [x,y,z,A,B,D,u,v,f,mirror,mat] of boxes){
+   let pt=[];for(let j=0;j<8;j++){
+    let p=pose([x+(((j&1)^mirror)?A+f:-f),y+(j&2?B+f:-f),z+(j&4?D+f:-f)],k);
+    for(let d=0;d<3;d++){lo[d]=Math.min(lo[d],p[d]);hi[d]=Math.max(hi[d],p[d])}pt.push(p)
+   }
+   let layer=mat?2:0;
+   mesh.push([pt,layer,[[0,1,2,u+D,v+D,A,B],[5,4,7,u+D*2+A,v+D,A,B],[4,0,6,u,v+D,D,B],[1,5,3,u+D+A,v+D,D,B],[4,5,0,u+D,v,A,D],[2,3,6,u+D+A,v,A,D]]])
+  }
+ }
+ let [mid,norm]=data[idx][7],unit=Math.min(w*.2,h*.2)*norm*Number(q('#zoom').value);
+ for(let [pts,layer,faces] of mesh){
+  let P=pts.map(p=>{let [x,y,z]=rot(p.map((x,j)=>x-mid[j]),0,turn,0);return [w*.5+x*unit,h*.535+(y*cos(pitch)-z*sin(pitch))*unit,y*sin(pitch)+z*cos(pitch)]});
+  let [tw,tex]=imgs[layer],eye=imgs[1];
+  for(let [a,b,c,U,V,du,dv] of faces){
+   let [x,y,z]=P[a],dx=P[b][0]-x,dy=P[b][1]-y,dz=P[b][2]-z,ex=P[c][0]-x,ey=P[c][1]-y,ez=P[c][2]-z,det=dx*ey-dy*ex;
+   if(Math.abs(det)<.01)continue;
+   let nx=(dy*ez-dz*ey)*unit,ny=(dz*ex-dx*ez)*unit;
+   let light=1.06+.56*(nx*.3+ny*.65+det*.67)*Math.sign(det)/Math.hypot(nx,ny,det);
+   let X=Math.min(w-1,Math.ceil(x+Math.max(0,dx)+Math.max(0,ex))),Y=Math.min(h-1,Math.ceil(y+Math.max(0,dy)+Math.max(0,ey))),L=Math.max(0,Math.floor(x+Math.min(0,dx)+Math.min(0,ex))),T=Math.max(0,Math.floor(y+Math.min(0,dy)+Math.min(0,ey)));
+   for(let j=T;j<=Y;j++)for(let i=L;i<=X;i++){
+    let u=((i-x)*ey-(j-y)*ex)/det,v=(dx*(j-y)-dy*(i-x))/det;
+    if(u<0||v<0||u>=1||v>=1)continue;
+    let dep=z+u*dz+v*ez,o=j*w+i;if(dep>=Z[o])continue;
+    let tx=(U+u*du)/size,ty=(V+v*dv)/size,at=4*(Math.floor(ty*tw)*tw+Math.floor(tx*tw));
+    if(tex[at+3]<25)continue;
+    Z[o]=dep;let e=eye?4*(Math.floor(ty*eye[0])*eye[0]+Math.floor(tx*eye[0])):0,alpha=eye?eye[1][e+3]/255:0;
+    for(let r=0;r<3;r++)pix[o*4+r]=(tex[at+r]*light+5)*(1-alpha)+(alpha?eye[1][e+r]*alpha:0);
+    pix[o*4+3]=255
+   }
+  }
+ }
+ ctx.putImageData(buffer,0,0)
+}
+function toggle(v){playing=v;q('#play').textContent=v?'Пауза':'Играть'}
+function change(i){
+ q('#progress').max=spans[i][1]-spans[i][0];
+ mode=i;frame=0;box=null;q('#progress').value=0;
+ document.querySelectorAll('#actions button:not(#listen)').forEach((b,k)=>b.setAttribute('aria-pressed',mode===k));
+ draw()
+}
+function reset(){turn=-.4;pitch=.08;q('#zoom').value=1;draw()}
+async function select(i){
+ let id=++rev;idx=i;imgs=[];box=null;previous=null;fade=0;audio.pause();audio.src=data[i][5];frame=0;q('#progress').value=0;q('h1').textContent=data[i][0];q('select').value=i;
+ q('#meta').textContent=('МОБЫ')+'  /  '+String(idx+1).padStart(2,'0')+' — 18';
+ document.querySelectorAll('aside button').forEach((b,k)=>b.setAttribute('aria-pressed',k===idx));
+ let arr=await Promise.all(data[i].slice(2,5).map(load));if(id!==rev)return;imgs=arr;reset()
+}
+data.forEach(([n],i)=>{let b=document.createElement('button');b.innerHTML='<span>'+String(i+1).padStart(2,'0')+'</span>'+n;b.onclick=()=>select(i);q('aside').append(b);q('select').append(new Option(n,i))});
+q('select').onchange=e=>select(+e.target.value);q('#reset').onclick=reset;q('#zoom').oninput=draw;
+let drag;cv.onpointerdown=e=>{drag=[e.clientX,e.clientY,turn,pitch];cv.setPointerCapture(e.pointerId)};
+cv.onpointermove=e=>{if(!drag)return;turn=drag[2]+(e.clientX-drag[0])*.012;pitch=Math.max(-1.3,Math.min(1.3,drag[3]-(e.clientY-drag[1])*.009));draw()};cv.onpointerup=cv.onpointercancel=()=>drag=null;
+const actions=document.querySelectorAll('#actions button:not(#listen)');
+actions.forEach((b,i)=>b.onclick=()=>{change(i);toggle(true)});
+q('#progress').oninput=e=>{toggle(false);fade=0;frame=+e.target.value;draw()};
+q('#play').onclick=()=>toggle(!playing);
+q('#listen').onclick=()=>{if(!audio.paused)audio.pause();else{audio.currentTime=0;audio.play().catch(()=>q('#listen').textContent='Нет поддержки OGG')}};
+audio.onpause=()=>q('#listen').textContent='Слушать';audio.onplay=()=>q('#listen').textContent='Стоп';
+q('#gun').onclick=()=>{rate=rate===1?.5:rate===.5?.25:1;q('#gun').textContent='Скорость ×'+rate};
+function step(now){
+ if(playing&&imgs.length&&now-last>=48/rate){
+ last=now;frame=(frame+1)%(spans[mode][1]-spans[mode][0]+1);q('#progress').value=frame;draw()
+ }
+ requestAnimationFrame(step)
+}
+window.onresize=()=>{if(q('iframe').hidden)draw()};toggle(playing);change(mode);select(idx);requestAnimationFrame(step)
+</script></html>

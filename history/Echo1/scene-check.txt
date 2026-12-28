@@ -1,0 +1,5 @@
+VERIFY 8400 joint matrices | max delta 7.152557373046875e-07 | min camera margin 0.043010056018829346
+Blender 4.3.2
+Read blend: "/workspace/scratch/b9acdc500f43/echo/release/OtherYou-Echo.blend"
+
+Blender quit

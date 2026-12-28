@@ -1,0 +1,75 @@
+package com.theunseen.p0;
+
+import com.theunseen.config.ModConfig;
+import com.theunseen.compat.voicechat.VoiceConsent;
+import com.theunseen.data.HorrorWorldData;
+import com.theunseen.init.ModGameRules;
+import com.theunseen.dimension.NightmareRealmManager;
+import com.mojang.brigadier.context.CommandContext;
+import net.minecraft.command.CommandSource;
+import net.minecraft.entity.player.ServerPlayerEntity;
+import net.minecraft.server.MinecraftServer;
+import net.minecraft.nbt.CompoundNBT;
+import net.minecraft.world.World;
+import java.util.UUID;
+import static com.theunseen.p0.CampaignHooks.*;
+
+public class HooksCheck {
+    public static void main(String[] args) throws Exception {
+        MinecraftServer s=new MinecraftServer();
+        HorrorWorldData d=data(s);
+        ModGameRules.running=true;
+        tick(d,123,1,s.world);tick(d,99999999,2,s.world);
+        assert d.getEffectiveProgressionTicks()==0L;
+        ServerPlayerEntity p=new ServerPlayerEntity(s);
+        tick(d,99999999,3,s.world); tick(d,-40,3,s.world);
+        assert d.getEffectiveProgressionTicks()==1L;
+        ModGameRules.running=false;tick(d,1234567,4,s.world);tick(d,0,500000,s.world);
+        assert d.getEffectiveProgressionTicks()==1L;
+        ModGameRules.running=true;tick(d,0,500001,s.world);assert d.getEffectiveProgressionTicks()==2;
+        System.out.println("PASS server hook, no players, duplicate tick, daylight jumps and countdown stop/resume");
+        CommandContext<CommandSource> ctx=new CommandContext<>();
+        ctx.source=new CommandSource();ctx.source.p=p;ctx.day=12;
+        CompoundNBT old=new CompoundNBT();old.putLong("HighestWorldDayTime",265L);
+        d.load(old);assert !d.needsCampaignReview() && d.getEffectiveProgressionTicks()==265;
+        old.putLong("HighestWorldDayTime",24000000);d.load(old);
+        assert d.needsCampaignReview() && !cmdParkour(ctx) && !canSecret(s,true);
+        assert setDay(ctx)==1 && day(s.world)==12 && !d.needsCampaignReview();
+        assert setDay(ctx)==-1 && !cmdCycle(ctx);
+        System.out.println("PASS first-day legacy progress and manual restore to day 12");
+        UUID boss=UUID.randomUUID();
+        assert cmdParkour(ctx);
+        d.setParkourActive(true); d.setHorrorGodUuid(boss);
+        ctx.day=20;assert setDay(ctx)==0 && !cmdParkour(ctx) && !canSecret(s,true) && !cmdEnding(ctx);
+        assert !nextCycle(s) && blockDeathStart(d,s);
+        assert d.claimParkourVictory(boss);
+        d.setParkourActive(false);assert ending(s); d.setCurseCleared(true);assert !ending(s) && nextCycle(s);
+        d.reawaken(false);assert day(s.world)==1 && cmdParkour(ctx);
+        System.out.println("PASS command, lethal damage and ritual gates, ordinary Eye replay starts on day 1");
+        assert !adopt(java.util.Collections.emptyList(),d) && position(null)==null;
+        net.minecraft.entity.Entity existing=new net.minecraft.entity.Entity();
+        assert adopt(java.util.Collections.singletonList(existing),d);
+        assert existing.getUUID().equals(d.getDay21Boss()) && d.bossChunk()!=null;
+        System.out.println("PASS pre-existing secret boss adopted with chunk, missing target tolerated");
+        d.setDay21Active(true);d.setDay21Boss(boss);assert day(s.world)==21;
+        assert !cmdParkour(ctx) && !cmdCycle(ctx) && !cmdEnding(ctx) && !canSecret(s,true) && setDay(ctx)==0;
+        assert !validSecretVictory(s,null) && !validSecretVictory(s,UUID.randomUUID()) && validSecretVictory(s,boss);
+        assert d.claimSecretVictory(boss) && !validSecretVictory(s,boss) && !canSecret(s,true) && nextCycle(s);
+        assert !d.canReawaken();
+        System.out.println("PASS secret phase blocks replay, requires expected boss, NG+ allowed after completion");
+        d.resetForNewGamePlus();d.setParkourActive(true);
+        UUID id=p.getUUID();d.saveReturnPosition(id,World.OVERWORLD,45,68,35,20,0);
+        d.setParkourActive(false);d.resetForNewGamePlus();d.load(d.save(new CompoundNBT()));p.nightmare=true;
+        NightmareRealmManager.fail=true;login(d,p);
+        assert d.hasArenaReturn(id) && d.getReturnPosition(id).x==45.0;
+        NightmareRealmManager.fail=false;login(d,p);
+        assert d.getReturnPosition(id)==null && !p.nightmare && !arena(s.world);
+        System.out.println("PASS failed teleport retains offline return through save and NG+, success consumes it");
+        commands(new com.mojang.brigadier.CommandDispatcher<CommandSource>());
+        assert voice(ctx,1)==0; ModConfig.enabled=true;
+        assert voice(ctx,1)==1 && VoiceConsent.owns(id,p);
+        assert !VoiceConsent.owns(id,new ServerPlayerEntity(s));
+        assert voice(ctx,0)==1 && voice(ctx,2)==1 && !VoiceConsent.owns(id,p);
+        System.out.println("PASS command consent, status and revoke with session owner check");
+    }
+}

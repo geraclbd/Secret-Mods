@@ -1,0 +1,13 @@
+{
+  "chronicle.theunseen.day_13.omen": "The pastures fell empty for an instant. A whisper broke the silence.",
+  "gui.theunseen.config.voicechat_integration": "Allow voice events on this server",
+  "command.theunseen.voice.revoked": "Voice hunting is off. The Unseen no longer processes your voice.",
+  "command.theunseen.voice.unavailable": "This server has disabled voice hunting or Simple Voice Chat is unavailable.",
+  "command.theunseen.voice.granted": "Voice hunting is on until disconnect or respawn. Use /unseenvoice revoke to stop.",
+  "command.theunseen.voice.active": "Voice hunting is on until disconnect or respawn.",
+  "command.theunseen.voice.inactive": "Voice hunting is off.",
+  "command.theunseen.voice.explain": "With permission, The Unseen measures volume for monsters without recording audio. Use /unseenvoice consent to opt in and /unseenvoice revoke to stop.",
+  "command.theunseen.campaign.phase_blocked": "Action unavailable. Check campaign progress and space for the boss.",
+  "message.theunseen.review": "Countdown paused. The old clock shows %s ticks. Events suggest day %s. After making a backup, an operator can confirm with /unseen day <1–20>.",
+  "message.theunseen.resumed": "Campaign resumed at day %s. World time was preserved."
+}

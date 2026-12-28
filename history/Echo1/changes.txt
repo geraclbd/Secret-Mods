@@ -1,0 +1,11 @@
+META-INF/MANIFEST.MF
+META-INF/mods.toml
+assets/theunseen/textures/entity/other_you_echo.png
+com/theunseen/client/model/OtherYouModel$Joint.class
+com/theunseen/client/model/OtherYouModel$Side.class
+com/theunseen/client/model/OtherYouModel.class
+com/theunseen/client/stability/MutationLayer.class
+com/theunseen/entity/OtherYouEntity.class
+com/theunseen/stability/ServerRules$Visit.class
+com/theunseen/stability/ServerRules$Windup.class
+com/theunseen/stability/ServerRules.class

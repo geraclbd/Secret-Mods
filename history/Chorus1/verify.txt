@@ -1,0 +1,5 @@
+POSE CHECK 164976 max row error 1.4526912697498728e-06
+Blender 4.3.2
+Read blend: "/workspace/scratch/b9acdc500f43/chorus/release/Chorus-Bestiary.blend"
+
+Blender quit

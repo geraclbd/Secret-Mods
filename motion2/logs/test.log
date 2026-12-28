@@ -1,0 +1,184 @@
+Input JAR 521cf95ecd4d11029fefe69417d74df3a65929efc89f1b4bc25da37d697bebea
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+PASS fresh Motion2 campaign, age 0
+Motion2 unconditional tick, elapsed=1
+PASS fresh Motion2 campaign, age 100
+Motion2 unconditional tick, elapsed=1
+PASS fresh Motion2 campaign, age 1000
+Motion2 unconditional tick, elapsed=1
+Motion2 enabled server without individual opt-in: packet reads=2 decodes=2 dispatched=2
+PASS new campaign starts on day 1 at world age 0
+PASS same tick counted once at age 0
+PASS pause at age 0
+PASS resume without catch-up at age 0
+PASS clock rollback at age 0
+PASS double restart at age 0
+PASS new campaign starts on day 1 at world age 100
+PASS same tick counted once at age 100
+PASS pause at age 100
+PASS resume without catch-up at age 100
+PASS clock rollback at age 100
+PASS double restart at age 100
+PASS new campaign starts on day 1 at world age 1000
+PASS same tick counted once at age 1000
+PASS pause at age 1000
+PASS resume without catch-up at age 1000
+PASS clock rollback at age 1000
+PASS double restart at age 1000
+PASS v4 round trip day 12
+PASS journal and ending day 12
+PASS v4 round trip day 19
+PASS journal and ending day 19
+PASS contradictory markers quarantine
+PASS quarantine does not advance
+PASS explicit day selection survives restart
+PASS unverified old clock requires review
+PASS integer ceiling
+PASS negative clamp
+PASS fast mode day 1
+PASS fast mode day 8
+PASS fast mode day 15
+PASS fast mode day 18
+PASS fast mode day 20
+PASS initial phase
+PASS double start and forced day 21 blocked
+PASS only one claim by arena boss
+PASS arena claim survives restart
+PASS offline return pending
+PASS secret day prevents arena restart
+PASS secret boss chunk retained
+PASS secret boss UUID and single claim
+PASS completed day protected
+PASS NG+ with preserved journal
+PASS offline return preserved across NG+
+PASS only offline arena ticket remains
+PASS normal nightmare position distinct from arena
+PASS mixed saved phase cannot restore arena or claim trophy
+Campaign assertions: 47
+PASS server hook, no players, duplicate tick, daylight jumps and countdown stop/resume
+PASS first-day legacy progress and manual restore to day 12
+PASS command, lethal damage and ritual gates, ordinary Eye replay starts on day 1
+PASS pre-existing secret boss adopted with chunk, missing target tolerated
+PASS secret phase blocks replay, requires expected boss, NG+ allowed after completion
+PASS failed teleport retains offline return through save and NG+, success consumes it
+PASS command consent, status and revoke with session owner check
+PASS no consent, two players: no packet reads or decodes
+PASS revoked decoder closed, PCM cleared, queued event discarded after re-grant
+PASS consent isolated per connection and cleared on disconnect
+PASS no stale events after server opt-out or session shutdown
+PASS special cue and render cancellation isolated to eligible animals
+PASS six of eight eligible animals hidden. Pet and named animal visible
+PASS pause freezes effect. Tick 100 restores visibility
+PASS unload and reused entity ID do not hide replacement
+PASS dimension change and disconnect clear local mask
+PASS optional bridge without any voice API classes on test classpath
+integrate com/theunseen/config/ModConfig
+integrate com/theunseen/client/gui/UnseenConfigScreen
+integrate com/theunseen/horror/HorrorEventHandler
+integrate com/theunseen/command/UnseenCommand
+integrate com/theunseen/horror/HorrorParkourManager
+integrate com/theunseen/item/EyeOfHorrorGodItem
+integrate com/theunseen/entity/HorrorGodEntity
+integrate com/theunseen/horror/Day21EndlessDirector
+integrate com/theunseen/horror/RitualManager
+integrate com/theunseen/horror/TwentyDayChronicleDirector
+integrate com/theunseen/client/ClientPacketHandlers
+integrate com/theunseen/client/ClientHorrorEvents
+Archive files 1105 -> 1117 ; changed 33 including 12 added
+Existing client descriptor: com/theunseen/item/EyeOfHorrorGodItem.class {b'net/minecraft/client/util/ITooltipFlag'}
+PASS changed common classes have no new client references
+PASS preserved /motion/ 2
+PASS preserved /client/nightfall/ 36
+PASS preserved /client/model/ 20
+PASS preserved /client/renderer/ 27
+PASS preserved /client/hunt/ 3
+PASS preserved /nightfall/ 71
+PASS preserved /hunt/ 8
+PASS preserved /stability/ 5
+PASS preserved /mixin/ 9
+PASS preserved /network/ 13
+PASS preserved /init/ 25
+PASS preserved /textures/ 214
+PASS preserved /sounds/ 158
+PASS preserved /loot_tables/ 41
+PASS protocol 8-motion, JSON + mcmeta 285 RU=EN 723
+PASS 16/16 armor IDs in existing loot, 8 connected smithing recipes
+PASS 2905 public/protected member signatures retained
+PASS ASM BasicVerifier classes 366, concrete methods 3230
+PASS added direct mod references resolved. Additional external call sites 3
+review 182 net/minecraft/entity/passive/AnimalEntity.func_145782_y()I
+review 182 net/minecraftforge/client/event/RenderLivingEvent$Pre.getEntity()Lnet/minecraft/entity/LivingEntity;
+review 182 net/minecraftforge/client/event/RenderLivingEvent$Pre.setCanceled(Z)V
+Retest packaged classes
+PASS new campaign starts on day 1 at world age 0
+PASS same tick counted once at age 0
+PASS pause at age 0
+PASS resume without catch-up at age 0
+PASS clock rollback at age 0
+PASS double restart at age 0
+PASS new campaign starts on day 1 at world age 100
+PASS same tick counted once at age 100
+PASS pause at age 100
+PASS resume without catch-up at age 100
+PASS clock rollback at age 100
+PASS double restart at age 100
+PASS new campaign starts on day 1 at world age 1000
+PASS same tick counted once at age 1000
+PASS pause at age 1000
+PASS resume without catch-up at age 1000
+PASS clock rollback at age 1000
+PASS double restart at age 1000
+PASS v4 round trip day 12
+PASS journal and ending day 12
+PASS v4 round trip day 19
+PASS journal and ending day 19
+PASS contradictory markers quarantine
+PASS quarantine does not advance
+PASS explicit day selection survives restart
+PASS unverified old clock requires review
+PASS integer ceiling
+PASS negative clamp
+PASS fast mode day 1
+PASS fast mode day 8
+PASS fast mode day 15
+PASS fast mode day 18
+PASS fast mode day 20
+PASS initial phase
+PASS double start and forced day 21 blocked
+PASS only one claim by arena boss
+PASS arena claim survives restart
+PASS offline return pending
+PASS secret day prevents arena restart
+PASS secret boss chunk retained
+PASS secret boss UUID and single claim
+PASS completed day protected
+PASS NG+ with preserved journal
+PASS offline return preserved across NG+
+PASS only offline arena ticket remains
+PASS normal nightmare position distinct from arena
+PASS mixed saved phase cannot restore arena or claim trophy
+Campaign assertions: 47
+PASS server hook, no players, duplicate tick, daylight jumps and countdown stop/resume
+PASS first-day legacy progress and manual restore to day 12
+PASS command, lethal damage and ritual gates, ordinary Eye replay starts on day 1
+PASS pre-existing secret boss adopted with chunk, missing target tolerated
+PASS secret phase blocks replay, requires expected boss, NG+ allowed after completion
+PASS failed teleport retains offline return through save and NG+, success consumes it
+PASS command consent, status and revoke with session owner check
+PASS no consent, two players: no packet reads or decodes
+PASS revoked decoder closed, PCM cleared, queued event discarded after re-grant
+PASS consent isolated per connection and cleared on disconnect
+PASS no stale events after server opt-out or session shutdown
+PASS special cue and render cancellation isolated to eligible animals
+PASS six of eight eligible animals hidden. Pet and named animal visible
+PASS pause freezes effect. Tick 100 restores visibility
+PASS unload and reused entity ID do not hide replacement
+PASS dimension change and disconnect clear local mask
+PASS optional bridge without any voice API classes on test classpath
+PASS camera distance clipping and monotonic transition, 2001 samples
+PASS 7 grenades both sides, release and cancel, 2254 samples
+PASS idle and 9 weapons x 15 cue states x 2 sides: 72000 samples, changing gait, jump, landing and crouch
+PASS MRPACK, exact JAR, Forge 36.2.39, both client-only dependencies unchanged
+bb6a7fdcb166efdc3cfc64e9d501e950150e821c391ab74036e759c978b7f9ac theunseen-1.3.0-preview4-motion2-p0.2.jar
+2a7a52c3025a8de58a462bf3147381821ce2cb93f9a84a2aa0f2237569af7d7b TheUnseen-Motion2-P0.2.mrpack

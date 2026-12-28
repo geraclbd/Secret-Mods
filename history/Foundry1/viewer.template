@@ -1,0 +1,142 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nightfall • Арсенал</title>
+<style>
+*{box-sizing:border-box}body{--ink:#f3f5f4;--dim:#9eabb2;--br:#2a343a;--fg:#e4b575;--panel:#131b20;margin:0;font:15px/1.35 Arial,sans-serif;background:#0b1014;color:var(--ink)}main{max-width:1330px;margin:auto;padding:0 36px}header,.row,.line,header strong,nav,.legend,.slider{display:flex;align-items:center}header,.line{justify-content:space-between}header{height:80px;border-bottom:1px solid var(--br)}header strong{gap:12px;font-size:20px;letter-spacing:1px}svg{display:block;flex-shrink:0}header span,.small,.num,footer small,time,.status{font:12px/1.35 monospace;letter-spacing:1.2px;text-transform:uppercase}header span,.small,.num,footer,time{color:var(--dim)}nav{gap:30px;overflow:auto}button,select{cursor:pointer;color:inherit;font:inherit;border:0;background:transparent}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--fg);outline-offset:-2px}nav button{padding:21px 0 17px;font-size:16px;white-space:nowrap;color:var(--dim);border-bottom:3px solid transparent}nav button[aria-pressed=true]{color:white;border-color:var(--fg)}nav small{padding-left:6px;color:#85949b;font:12px monospace}section{display:grid;grid-template-columns:230px minmax(0,1fr);background:var(--panel);border:1px solid var(--br);border-radius:8px;overflow:hidden}aside{background:#10171b;display:flex;flex-direction:column;border-right:1px solid var(--br);padding:10px 0}aside button{display:flex;align-items:center;gap:14px;text-align:left;border-left:3px solid transparent;padding:13px 15px;min-height:57px}aside button[aria-pressed=true]{background:#222e34;border-color:var(--fg)}aside button:hover,.tools button:hover,.reset:hover,#slow:hover{background:#233039}aside b{font-size:15px;font-weight:600;display:block}aside .num{font-size:12px}aside i{height:26px;width:5px;border-radius:1px}aside .small{font-size:11px;letter-spacing:.8px}article{min-width:0}#stage{height:clamp(395px,54vh,585px);position:relative;overflow:hidden;background:radial-gradient(ellipse at 47% 47%,#394a51 0,#22313a 41%,#111b22 83%)}#stage:before{content:'';position:absolute;inset:0;background-image:linear-gradient(to right,#b5d6e909 1px,transparent 1px),linear-gradient(to bottom,#b5d6e909 1px,transparent 1px);background-size:35px 35px;mask-image:linear-gradient(120deg,black,transparent 52%,black)}canvas{display:block;width:100%;height:100%;touch-action:none;filter:drop-shadow(3px 20px 11px #05090b80);cursor:grab}canvas:active{cursor:grabbing}.title{position:absolute;top:24px;left:28px;pointer-events:none;text-shadow:0 2px 6px #10171b}.status{color:var(--fg);font-weight:bold}h1{font-size:clamp(24px,3vw,40px);margin:4px 0 0;letter-spacing:-.8px;line-height:1.12}.reset{position:absolute;right:20px;top:21px;padding:10px;background:#0b10147c;border:1px solid #536069;border-radius:5px}.legend{gap:8px;position:absolute;font-size:13px;color:#c5d0d5;bottom:15px;left:24px;right:24px;justify-content:space-between}.legend .row{gap:10px}.slider{gap:13px}.slider input{flex:1;min-width:56px}.row{gap:6px}input{accent-color:var(--fg);cursor:pointer}#zoom{width:93px}#tools{display:grid;gap:17px;padding:17px 22px 19px;border-top:1px solid var(--br)}.tools,.mods{display:flex;flex-wrap:wrap;gap:6px}.tools button,.mods select,.mods button,#slow{background:#1b252b;color:#d4dde2;border:1px solid #35424b;padding:8px 11px;border-radius:4px;font-size:14px}.tools button[aria-pressed=true],.mods button[aria-pressed=true]{color:var(--fg);border-color:var(--fg)}#play{background:var(--fg);color:#101518;border-radius:50%;height:36px;width:36px;display:grid;place-items:center;flex-shrink:0}#slow{font:14px monospace;padding:8px 10px;min-width:60px}.mods{padding:12px 22px;border-top:1px solid var(--br);background:#10171b;align-items:center}.mods:empty{display:none}.mods .small{padding-right:7px}.mods select{max-width:180px}footer{padding:16px 0 26px;font-size:13px;line-height:1.55}.combo{display:none;width:100%;border:0;background:#202b31;padding:13px}header svg{color:#dae7ed}
+@media(max-width:900px){main{padding:0 16px}section{display:block}.combo{display:block}aside{display:none}header{height:62px}nav{gap:19px}nav button{font-size:14px;padding:14px 0}#stage{height:55vh}.title{top:17px;left:17px}#tools,.mods{padding:13px}.legend{left:15px;right:15px}.mods select{max-width:149px}.tools button{font-size:13px}.mods .small{display:none}}
+@media(max-width:570px){header strong{font-size:17px}header span{font-size:10px}#stage{height:370px}.legend span{font-size:11px}#zoom{width:65px}.slider{gap:7px}.tools{gap:5px}.tools button{padding:7px 8px}time{font-size:10px}.mods select{max-width:146px;padding:8px;font-size:13px}.reset{right:13px;top:14px}.title{max-width:74%}nav{gap:15px}nav small{display:none}#tools{gap:11px}}
+</style></head>
+<body><main><header><strong><svg width="35" height="32" viewBox="0 0 36 32" fill="currentColor"><path d="M1 29V3h6l12 15V3h6v26h-6L7 14v15Z"/><path d="M28 3h7v6h-7zm0 10h5v5h-5z" fill="#e9b56c"/></svg>NIGHTFALL</strong><span>THE UNSEEN &nbsp; / &nbsp; FOUNDRY 01</span></header>
+<nav aria-label="Категории"></nav><section><aside></aside><article><select class="combo" aria-label="Модель"></select>
+<div id="stage"><canvas aria-label="Объёмная модель"></canvas><div class="title"><div class="status"></div><h1></h1></div>
+<button class="reset" title="Сбросить ракурс" aria-label="Сбросить ракурс"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 3v6h6M2 9a8 8 0 1 1 2 7"/></svg></button>
+<div class="legend"><span>Вращение мышью или пальцем</span><div class="row">−<input id="zoom" type="range" min=".65" step=".05" max="2.6" value="1" aria-label="Масштаб">+</div></div></div>
+<div class="mods"></div><div id="tools"><div class="tools"></div>
+<div class="slider"><button id="play" aria-label="Пауза"></button><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Позиция"><time></time><button id="slow">×1</button></div></div></article></section>
+<footer>Позы оружия рассчитаны игровым контроллером на тестовых данных. У брони показана тёмная подложка вместо скина игрока. Вращение снаряжения служит для осмотра. Свет и масштаб в Minecraft могут отличаться.</footer></main>
+<script>
+const data=__KIT__,q=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],cv=q('canvas'),ctx=cv.getContext('2d'),{sin,cos,PI}=Math;
+const categories=['Оружие','Броня','Гранаты','Артефакты'], ranges=[[0,9],[9,13],[13,20],[20,24]];
+const gunTypes=['Пистолет','Дробовик','Автомат','Карабин','Пистолет-пулемёт','Винтовка','Пулемёт','Импульсное оружие','Энергетическое оружие'];
+const suits=['Разведчик','Штурмовик','Бастион','Экзокостюм'];
+const modes=[[1,'Взять'],[2,'Выстрел'],[20,'Прицел'],[3,'Дозарядка'],[4,'Перезарядка'],[8,'Осмотр']];
+const offsets={left:[5,2,0],right:[-5,2,0],bootL:[2,12,0],bootR:[-2,12,0]};
+const attachments=Object.values(data.attachments),active=new Set();
+let category=0,index=3,action=4,t=.15,rate=1,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,dirty=true,last=0;
+let charged=null;let yaw=-.34,pitch=.19,version=0,tex=null,drag=null,mode='layer_1',ready=0,mid=[0,0,0],radius=[1,1,1];
+const rot=([x,y,z],a,b,c)=>{let r=y*cos(a)-z*sin(a),d=y*sin(a)+z*cos(a),u=x*cos(b)+d*sin(b);return [u*cos(c)-r*sin(c),u*sin(c)+r*cos(c),d*cos(b)-x*sin(b)]};
+const add=(a,b)=>a.map((v,k)=>v+b[k]);
+const part=()=>data.titles[index],gear=()=>data.kit[part()[0]];
+function title(i){let n=data.titles[i][0];return i<9?n.split('_')[1][0].toUpperCase()+n.split('_')[1].slice(1):i<13?suits[i-9]:data.labels[n].replace(' граната NF','').replace('Граната Бездны NF','Бездна').replace('Стазис-граната NF','Стазис').replace('Тяжёлый Щит','Щит')}
+function code(i){return i<9?data.titles[i][0].split('_')[0].toUpperCase():i<13?'MK–'+['I','II','III','IV'][i-9]:i<20?'NF / '+data.titles[i][0].slice(8).toUpperCase():'R–0'+(i-19)}
+function button(where,txt,fn,yes){let b=document.createElement('button');b.innerHTML=txt;b.onclick=fn;if(yes!==undefined)b.setAttribute('aria-pressed',String(yes));q(where).append(b);return b}
+function reset(){yaw=category?.36:-.34;pitch=category?.105:.16;q('#zoom').value=1;dirty=true}
+function getTex(key){return new Promise((ok,no)=>{let im=new Image();im.onload=()=>{let b=document.createElement('canvas'),g=b.getContext('2d');b.width=b.height=512;g.drawImage(im,0,0);ok(g.getImageData(0,0,512,512).data)};im.onerror=no;im.src=data.textures[key]})}
+function extent(){
+ let lo=[1e6,1e6,1e6],hi=lo.map(x=>-x);
+ for(let [g,m,x,y,z,w,h,d] of gear()){
+  if(attachments.includes(g)&&!active.has(g))continue;
+  const p=add([x,y,z],offsets[g]||[0,0,0]);
+  for(let k=0;k<3;k++){lo[k]=Math.min(lo[k],p[k]);hi[k]=Math.max(hi[k],p[k]+[w,h,d][k])}
+ }
+ mid=lo.map((v,k)=>(v+hi[k])*.5);radius=hi.map((v,k)=>v-lo[k]);
+}
+async function loadTexture(){
+ const rev=++version;
+ let next=await getTex(index===12?'nightfall_mk4_'+mode:part()[2]);
+ if(index===12&&!charged)charged=await getTex('nightfall_mk4_layer_1');if(rev!==version)return;tex=next;ready=rev;dirty=true
+}
+function modMenu(){
+ let panel=q('.mods');panel.innerHTML='';
+ if(category===0){
+  panel.innerHTML='<span class="small">Обвес</span>';
+  for(let [desc,group] of [['Прицел',[[0,'Без прицела'],['opticReflex','Коллиматор'],['opticScope','Оптика']]],['Ствол',[[0,'Без насадки'],['barrelSuppressor','Глушитель'],['barrelFlashlight','Фонарь'],['barrelLaser','Лазер']]],['Модуль',[[0,'Без модуля'],['coreEnergy','Энергия'],['coreAntiP','Подавитель']]]]){
+   let s=document.createElement('select');s.setAttribute('aria-label',desc);for(let [id,label] of group)s.append(new Option(label,id,false,active.has(id)));
+   s.onchange=()=>{for(let [id] of group)active.delete(id);if(s.value!=='0')active.add(s.value);extent();dirty=true};panel.append(s)
+  }
+  let x=button('.mods','Магазин +',()=>{active.has('extMag')?active.delete('extMag'):active.add('extMag');x.setAttribute('aria-pressed',String(active.has('extMag')));extent();dirty=true},active.has('extMag'))
+ }
+ if(index===12){
+  panel.innerHTML='<span class="small">Заряд нагрудника</span>';for(let [id,label] of [['layer_1','Норма'],['warning','Низкий'],['off','Разряжен']])button('.mods',label,()=>{mode=id;modMenu();loadTexture()},id===mode)
+ }
+}
+function controls(){
+ q('.tools').innerHTML='';for(let [k,n] of (category===0?modes:[[0,'Обзор 360°'],[-1,'Ракурс']]))button('.tools',n,()=>{action=k;t=0;playing=true;controls();dirty=true},k===action);
+ q('#play').setAttribute('aria-label',playing?'Пауза':'Старт');q('#play').innerHTML='<svg fill="currentColor" width="17" height="17" viewBox="0 0 20 20"><path d="'+(playing?'M4 3h4v14H4zm8 0h4v14h-4z':'M5 2L18 10L5 18Z')+'"/></svg>';
+}
+async function choose(i){
+ index=i;category=ranges.findIndex(([a,b])=>i>=a&&i<b);mode='layer_1';action=category?0:4;t=0;active.clear();part()[3].forEach(k=>active.add(k));
+ document.body.style.setProperty('--fg','#'+data.materials[part()[2]][4]);q('.combo').value=i;
+ q('h1').textContent=title(i);q('.status').textContent=code(i)+'   /   '+(category?categories[category]:gunTypes[i]);
+ all('aside button').forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k+ranges[category][0])));
+ all('nav button').forEach((b,k)=>b.setAttribute('aria-pressed',String(category===k)));
+ reset();modMenu();controls();extent();await loadTexture()
+}
+function switchTab(c,id=ranges[c][0]){
+ q('aside').innerHTML='';q('.combo').innerHTML='';
+ let [from,to]=ranges[c];for(let j=from;j<to;j++){
+  const col=data.materials[data.titles[j][2]][4];
+  button('aside','<i style="background:#'+col+'"></i><div><div class="small">'+code(j)+'</div><b>'+title(j)+'</b></div>',()=>choose(j));q('.combo').append(new Option(code(j)+'   '+title(j),j))
+ }
+ return choose(id)
+}
+function duration(){return category?5:(data.frames[part()[0]][action].length-1)/40}
+function draw(){
+ if(!tex||ready!==version)return;
+ let [name,parts]=part();
+ let dpr=Math.min(devicePixelRatio||1,1.42),W=Math.round(cv.clientWidth*dpr),H=Math.round(cv.clientHeight*dpr);
+ if(!W||!H)return;
+ if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}
+ const buffer=ctx.createImageData(W,H),pix=buffer.data,Z=new Float32Array(W*H).fill(1e8);
+ let pose=null,turn=yaw,view=pitch;
+ const gun=category===0,suit=category===1,scale=Number(q('#zoom').value);
+ let unit=scale*(gun?Math.min(W*.78/(radius[2]+2),H*.53/(radius[1]+4)):Math.min(W*.59/(Math.max(radius[0],radius[2])*1.13),H*.68/(radius[1]+radius[2]*.16)));
+ if(gun){
+  let frames=data.frames[name][action],pos=Math.min(t,1)*(frames.length-1),idx=Math.floor(pos),frac=pos-idx;pose=frames[idx].map((x,k)=>x+frac*((frames[idx+1]||frames[idx])[k]-x));
+  if(action===20){const ads=Math.min(1,Math.min(t,1-t)*3.2);turn+=(PI/2-turn)*ads;view*=1-ads}
+ }else turn+=action===0?t*2*PI:sin(PI*t*2)*.49;
+ const faces=(w,h,d)=>[[0,1,2,d,d,w,h],[5,4,7,d*2+w,d,w,h],[4,0,6,0,d,d,h],[1,5,3,d+w,d,d,h],[4,5,0,d,0,w,d],[2,3,6,d+w,0,w,d]];
+ let model=gear();
+ if(suit)model=model.concat([['helmet',0,-3.93,-7.94,-4,7.86,7.84,7.95],['left',7,-.96,-1.89,-1.92,3.92,11.74,3.84],['right',7,-2.96,-1.89,-1.92,3.92,11.74,3.84],['bootL',7,-1.92,.06,-1.93,3.84,11.78,3.86],['bootR',7,-1.92,.06,-1.93,3.84,11.78,3.86]]);
+ for(let [g,mat,x,y,z,w,h,d] of model){
+  if(attachments.includes(g)&&!active.has(g))continue;
+  let surface=(index===12&&(g==='helmet'||g.startsWith('boot')))?charged:tex;let ps=gun?pose.slice(6+6*parts.indexOf(g),12+6*parts.indexOf(g)):null,points=[];
+  for(let j=0;j<8;j++){
+   let p=[x+(j&1?w:0),y+(j&2?h:0),z+(j&4?d:0)];
+   if(gun){p=add(rot(p,ps[3],ps[4],ps[5]),ps)}
+   if(suit)p=add(p,offsets[g]||[0,0,0]);
+   p=p.map((v,k)=>v-mid[k]);
+   if(gun){
+    p=rot(p,pose[3]*PI/180,pose[4]*PI/180,pose[5]*PI/180);
+    p=[p[2]+(pose[2]-data.frames[name][action].at(-1)[2])*4.8,p[1],p[0]];
+   }else if(suit)p[1]*=-1;
+   let [X,Y,L]=rot(rot(p,0,turn,0),view,0,0);points.push([W*.5+X*unit,H*(gun?.52:.54)-Y*unit,L*unit]);
+  }
+  for(const [a,b,c,U,V,du,dv] of faces(w,h,d)){
+   const [ox,oy,oz]=points[a],dx=points[b][0]-ox,dy=points[b][1]-oy,dz=points[b][2]-oz,ex=points[c][0]-ox,ey=points[c][1]-oy,ez=points[c][2]-oz,det=dx*ey-dy*ex;
+   if(Math.abs(det)<.01)continue;
+   const nx=dy*ez-dz*ey,ny=dz*ex-dx*ez;
+   const light=mat===5?1.32:1.04+.48*(nx*.35+ny*.79+det*.37)*Math.sign(det)/Math.hypot(nx,ny,det);
+   const maxx=Math.min(W-1,Math.ceil(ox+Math.max(0,dx)+Math.max(0,ex))),maxy=Math.min(H-1,Math.ceil(oy+Math.max(0,dy)+Math.max(0,ey))),minx=Math.max(0,Math.floor(ox+Math.min(0,dx)+Math.min(0,ex))),miny=Math.max(0,Math.floor(oy+Math.min(0,dy)+Math.min(0,ey)));
+   const tx=2*(1+64*(mat%4)+U),ty=2*(73+(mat>>2)*40+V);
+   for(let j=miny;j<=maxy;j++)for(let i=minx;i<=maxx;i++){
+    let u=((i-ox)*ey-(j-oy)*ex)/det,v=(dx*(j-oy)-dy*(i-ox))/det;
+    if(u<0||v<0||u>=1||v>=1)continue;
+    let dep=oz+u*dz+v*ez,o=j*W+i;if(dep>=Z[o])continue;
+    let at=4*((ty+v*dv*2|0)*512+(tx+u*du*2|0));Z[o]=dep;
+    for(let n=0;n<3;n++)pix[o*4+n]=surface[at+n]*light+2;pix[o*4+3]=255;
+   }
+  }
+ }
+ ctx.putImageData(buffer,0,0);q('#seek').value=1000*Math.min(1,t);q('time').textContent=(Math.min(1,t)*duration()).toFixed(2)+' / '+duration().toFixed(2)
+}
+categories.forEach((v,i)=>button('nav',v+'<small>'+String(ranges[i][1]-ranges[i][0]).padStart(2,'0')+'</small>',()=>switchTab(i)));
+q('#play').onclick=()=>{playing=!playing;controls()};
+q('#slow').onclick=()=>{rate=rate===1?.5:rate===.5?.25:1;q('#slow').textContent='×'+rate};
+q('#zoom').oninput=()=>dirty=true;
+q('#seek').oninput=e=>{playing=false;t=+e.target.value/1000;controls();dirty=true};
+cv.onpointerdown=e=>{drag=[e.clientX,e.clientY,yaw,pitch];cv.setPointerCapture(e.pointerId)};
+cv.onpointermove=e=>{if(!drag)return;yaw=drag[2]+(e.clientX-drag[0])*.009;pitch=Math.max(-1.51,Math.min(1.51,drag[3]-(e.clientY-drag[1])*.009));dirty=true};cv.onlostpointercapture=()=>drag=null;
+q('.reset').onclick=reset;window.onresize=()=>dirty=true;
+function tick(now){if(playing&&ready===version){t+=Math.min(.075,(now-last)/1000)*rate/duration();if(t>1+(category?0:.45)/duration())t=0;dirty=true}last=now;if(dirty){draw();dirty=false}requestAnimationFrame(tick)}
+switchTab(0,3);requestAnimationFrame(tick);
+</script></body></html>

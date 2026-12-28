@@ -1,0 +1,124 @@
+package lab;
+import com.theunseen.nightfall.weapon.*;import com.theunseen.nightfall.grenade.*; import com.theunseen.network.*; import com.theunseen.network.packet.*;import com.theunseen.client.nightfall.*;import net.minecraft.util.math.BlockPos;import net.minecraft.inventory.EquipmentSlotType;import net.minecraftforge.client.event.RenderGameOverlayEvent;import net.minecraftforge.event.entity.EntityJoinWorldEvent;import net.minecraft.world.server.ServerWorld;
+import net.minecraft.client.*;
+import net.minecraft.client.entity.player.ClientPlayerEntity;
+import net.minecraft.client.renderer.texture.NativeImage;
+import net.minecraft.client.settings.PointOfView;
+import net.minecraft.entity.player.*;
+import net.minecraft.item.*;
+import net.minecraft.server.MinecraftServer;
+import net.minecraft.util.*;
+import net.minecraft.util.registry.DynamicRegistries;
+import net.minecraft.world.gen.settings.DimensionGeneratorSettings;
+import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.event.TickEvent;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.registries.ForgeRegistries;
+import java.io.*;
+@Mod("motionlab")
+public class Lab {
+ int start=0,t=-185;boolean launched;
+ public Lab(){MinecraftForge.EVENT_BUS.register(this);}
+ @SubscribeEvent public void onTick(TickEvent.ClientTickEvent e){
+   if(e.phase!=TickEvent.Phase.END)return;
+   Minecraft m=Minecraft.func_71410_x();
+   if(!launched && m.field_71462_r!=null && m.func_213250_au()==null && ++start>55){
+     launched=true;System.out.println("LAB: demo from "+m.field_71462_r.getClass());
+     if(new File("saves/Demo_World/level.dat").isFile())m.func_238191_a_("Demo_World");
+     else{
+       DynamicRegistries.Impl registry=DynamicRegistries.func_239770_b_();
+       m.func_238192_a_("Demo_World",MinecraftServer.field_213219_c,registry,DimensionGeneratorSettings.func_242752_a(registry));
+     }
+     return;
+   }
+   if(m.field_71439_g==null || m.field_71441_e==null){
+    if(launched && m.field_71462_r!=null && ++start%22==0){
+      System.out.println("LAB: before world "+m.field_71462_r.getClass()+" "+m.field_71462_r.func_231171_q_().getString());
+      if(m.field_71462_r instanceof net.minecraft.client.gui.screen.ConfirmScreen || m.field_71462_r instanceof net.minecraft.client.gui.screen.ConfirmBackupScreen){
+        for(Object button:m.field_71462_r.func_231039_at__())if(button instanceof net.minecraft.client.gui.widget.button.Button){((net.minecraft.client.gui.widget.button.Button)button).func_230930_b_();break;}
+      }
+    }return;}
+   ClientPlayerEntity p=m.field_71439_g;t++;
+   if(m.field_71462_r!=null && t>-175){System.out.println("LAB: screen "+m.field_71462_r.getClass());m.func_147108_a(null);}
+   if(t%20==0)System.out.println("LAB: "+t+" player "+p.field_70173_aa+" at "+p.func_226277_ct_()+","+p.func_226278_cu_()+","+p.func_226281_cx_()+" holding "+p.func_184614_ca());
+   if(t==8){m.func_193032_ao().func_193292_a(net.minecraft.client.tutorial.TutorialSteps.NONE);p.field_71071_by.field_70461_c=0;}
+   if(t<45)return;
+   boolean third=(t>=155&&t<222)||(t>=277&&t<336)||t>=420;
+   m.field_71474_y.func_243229_a(third?PointOfView.THIRD_PERSON_FRONT:PointOfView.FIRST_PERSON);
+   m.field_71474_y.field_74334_X=third?43:70;
+   p.field_70125_A=third?10:4;
+   if(t>=48 && t<62)m.field_71474_y.field_74313_G.func_225593_a_(true);else m.field_71474_y.field_74313_G.func_225593_a_(false);
+   if(t==62 || t==71 || t==79 || t==172 ||t==180)gun(1);
+   if(t==89 || t==189)gun(2);
+   if(t==134)gun(6);
+   if(t==244||t==304||t==360||t==391){
+      System.out.println("LAB: use t="+t+" "+p.func_184614_ca());
+      m.field_71442_b.func_187101_a(p,m.field_71441_e,Hand.MAIN_HAND);
+   }
+   if(t>=420){
+      m.field_71474_y.field_74351_w.func_225593_a_(t>=426&&t<487);
+      m.field_71474_y.field_151444_V.func_225593_a_(t>=453&&t<487);
+      m.field_71474_y.field_74314_A.func_225593_a_(t==466||t==467);
+      m.field_71474_y.field_228046_af_.func_225593_a_(t>=498&&t<=525);
+      m.field_71474_y.field_74370_x.func_225593_a_(t>=501&&t<519);
+   }
+   if(t==393)p.field_71071_by.field_70461_c=3;
+   if(t==565){System.out.println("LAB: complete grenades="+spawns);m.func_71400_g();}
+   if(t%5==0)System.out.println("LAB: cue "+t+" "+NightfallClientState.animType+" left="+NightfallClientState.animTicks+" / "+p.func_184614_ca());
+ }
+ static void gun(int n){ModNetworking.sendToServer(new NightfallWeaponActionPacket(n,""));}
+ int k=-185,spawns=0;
+ static ItemStack get(String name,int n){return new ItemStack(ForgeRegistries.ITEMS.getValue(new ResourceLocation("theunseen",name)),n);}
+ static void block(ServerWorld w,int x,int y,int z,String id){
+    w.func_180501_a(new BlockPos(x-189,90+y,z-191),ForgeRegistries.BLOCKS.getValue(new ResourceLocation("minecraft",id)).func_176223_P(),2);
+ }
+ static void stage(ServerPlayerEntity p){
+    ServerWorld w=p.func_71121_q();w.func_241114_a_(12350);w.func_241113_a_(3000,0,false,false);
+    for(int x=-10;x<=10;x++)for(int z=-13;z<=22;z++){
+     block(w,x,0,z,Math.abs(x)==5?"yellow_terracotta":z%5==0?"polished_andesite":(Math.abs(x)==4?"black_concrete":"smooth_stone"));
+     if((z%6==0||z==-13)&&Math.abs(x)==6)for(int y=1;y<=5;y++)block(w,x,y,z,y==4?"ochre_froglight".replace("ochre_froglight","sea_lantern"):"polished_blackstone_bricks");
+     if(z==-12 && Math.abs(x)<7)for(int y=1;y<6;y++)block(w,x,y,z,y==4&&Math.abs(x)<2?"sea_lantern":x%4==0?"polished_blackstone_bricks":y==2?"orange_terracotta":"gray_concrete");
+    }
+    p.func_200619_a(w,-188.5,91,-190.5,0,4);
+    for(EquipmentSlotType slot:new EquipmentSlotType[]{EquipmentSlotType.HEAD,EquipmentSlotType.CHEST,EquipmentSlotType.LEGS,EquipmentSlotType.FEET}){
+       String name=slot==EquipmentSlotType.HEAD?"helmet":slot==EquipmentSlotType.CHEST?"chestplate":slot==EquipmentSlotType.LEGS?"leggings":"boots";
+       p.func_184201_a(slot,get("nightfall_mk4_"+name,1));
+    }
+ }
+ @SubscribeEvent public void server(TickEvent.PlayerTickEvent e){
+  if(e.phase!=TickEvent.Phase.END || !(e.player instanceof ServerPlayerEntity))return;
+  ServerPlayerEntity p=(ServerPlayerEntity)e.player;
+  k++;
+  if(k==-177||k==7){stage(p);p.field_71071_by.field_70461_c=0;}
+  if(k==23){
+    ItemStack wep=get("nf416_spectre",1);
+    NightfallWeaponItem i=(NightfallWeaponItem)wep.func_77973_b();
+    NightfallWeaponItem.setAmmo(wep,17,i.spec);
+    p.field_71071_by.func_70299_a(7,get("ammo_armor_piercing",64));
+    p.field_71071_by.func_70299_a(8,get("ammo_standard",64));
+    p.func_184611_a(Hand.MAIN_HAND,wep);
+  }
+  if(k==220)p.func_184611_a(Hand.MAIN_HAND,get("grenade_smoke",2));
+  if(k==338)p.func_184611_a(Hand.MAIN_HAND,get("grenade_uv",1));
+  if(k==416){stage(p);p.func_184611_a(Hand.MAIN_HAND,get("nf74_hunter",1));}
+  if(k==377)p.func_184611_a(Hand.MAIN_HAND,get("grenade_emp",1));
+  if(k%10==0)System.out.println("LAB: server "+k+" "+p.func_184614_ca()+" ammo "+NightfallWeaponItem.getAmmo(p.func_184614_ca()));
+ }
+ @SubscribeEvent public void join(EntityJoinWorldEvent e){
+   if(e.getEntity() instanceof NightfallGrenadeEntity&&!e.getWorld().field_72995_K){
+     spawns++;System.out.println("LAB: projectile k="+k+" "+((NightfallGrenadeEntity)e.getEntity()).getGrenadeType());
+   }
+ }
+ @SubscribeEvent(priority=net.minecraftforge.eventbus.api.EventPriority.HIGHEST) public void clean(RenderGameOverlayEvent.Pre e){
+    if(t>35 && e.getType()==RenderGameOverlayEvent.ElementType.ALL)e.setCanceled(true);
+ }
+ int last=-1;java.util.concurrent.ExecutorService saves=java.util.concurrent.Executors.newFixedThreadPool(2,r->{Thread t=new Thread(r);t.setDaemon(true);return t;});
+ @SubscribeEvent public void render(TickEvent.RenderTickEvent e){
+  if(e.phase!=TickEvent.Phase.END || t<44||last==t||t>542)return;last=t;
+  Minecraft m=Minecraft.func_71410_x();
+  final NativeImage frame=ScreenShotHelper.func_198052_a(960,540,m.func_147110_a()); final int current=t; saves.submit(()->{try(NativeImage img=frame){
+   img.func_209271_a(new File("frames/"+current+".png"));
+  }catch(Exception err){err.printStackTrace();}});
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smithing",
+  "base": {
+    "item": "theunseen:nightfall_mk1_helmet"
+  },
+  "addition": {
+    "item": "minecraft:diamond"
+  },
+  "result": {
+    "item": "theunseen:nightfall_mk2_helmet",
+    "count": 1
+  }
+}

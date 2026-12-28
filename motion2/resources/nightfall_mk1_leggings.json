@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smithing",
+  "base": {
+    "item": "minecraft:iron_leggings"
+  },
+  "addition": {
+    "item": "theunseen:shadow_remnant"
+  },
+  "result": {
+    "item": "theunseen:nightfall_mk1_leggings",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "tt2mDlOP",
+    "game_versions": [
+      "1.16.5"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "files": [
+      {
+        "id": "tSu9V5LX",
+        "hashes": {
+          "sha1": "2de9be5a247106caaa39eb22178ae686a04a00ed",
+          "sha512": "9cd9640f2c387be69a9f5553ae26b45d491d08cb40889f5d8ef56840e07f3796a60728a2937076799b9d4fc879a9a0c4a20be31fc3dd506a56daef7c8730a068"
+        },
+        "url": "https://cdn.modrinth.com/data/H5XMjpHi/versions/tt2mDlOP/firstperson-forge-2.4.9-mc1.16.5.jar",
+        "filename": "firstperson-forge-2.4.9-mc1.16.5.jar",
+        "primary": true,
+        "size": 128626,
+        "file_type": null
+      }
+    ],
+    "version_number": "2.4.9"
+  }
+]
