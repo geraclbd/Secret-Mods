@@ -1,0 +1,76 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "min": 3,
+        "max": 5
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nf249_cerberus",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nf416_spectre",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:ammo_armor_piercing",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 18,
+                "max": 40
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:grenade_smoke",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:attach_scope",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:attach_laser",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:portable_radar",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:motion_sensor",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:protective_beacon",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

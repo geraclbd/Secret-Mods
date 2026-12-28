@@ -1,0 +1,71 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "min": 3,
+        "max": 5
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nf416_spectre",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:ammo_ultraviolet",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 16,
+                "max": 32
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:grenade_uv",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:uv_flashlight",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:entity_scanner",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:attach_reflex",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:night_vision_goggles",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:gas_mask",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

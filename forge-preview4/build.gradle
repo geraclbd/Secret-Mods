@@ -1,0 +1,101 @@
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net' }
+        maven { url = 'https://repo.spongepowered.org/repository/maven-public/' }
+        mavenCentral()
+    }
+    dependencies {
+        classpath group: 'net.minecraftforge.gradle', name: 'ForgeGradle', version: '5.1.77'
+        classpath 'org.spongepowered:mixingradle:0.7.38'
+    }
+}
+
+apply plugin: 'net.minecraftforge.gradle'
+apply plugin: 'org.spongepowered.mixin'
+apply plugin: 'eclipse'
+apply plugin: 'maven-publish'
+
+version = '1.3.0-preview4-p0.1'
+// Preview4 development version. Test the lower bound with -PforgeVersion=36.2.39.
+def targetForge = findProperty('forgeVersion') ?: '36.2.42'
+group = 'com.theunseen'
+archivesBaseName = 'theunseen'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(8)
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+minecraft {
+    mappings channel: 'official', version: '1.16.5'
+
+    runs {
+        client {
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+            if (System.getProperty('theunseen.qaCapture') != null) {
+                property 'theunseen.qaCapture', System.getProperty('theunseen.qaCapture')
+            }
+            arg "-mixin.config=theunseen.mixins.json"
+
+            mods {
+                theunseen {
+                    source sourceSets.main
+                }
+            }
+        }
+
+        server {
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+            arg "-mixin.config=theunseen.mixins.json"
+
+            mods {
+                theunseen {
+                    source sourceSets.main
+                }
+            }
+        }
+    }
+}
+
+mixin {
+    add sourceSets.main, "theunseen.refmap.json"
+    config "theunseen.mixins.json"
+}
+
+repositories {
+    maven { url = 'https://maven.maxhenkel.de/repository/public' }
+}
+
+dependencies {
+    if (gradle.startParameter.offline) {
+        testImplementation fileTree(dir: new File(gradle.gradleHomeDir, 'lib'), include: ['junit-4.13.2.jar', 'hamcrest-core-1.3.jar'])
+    } else {
+        testImplementation 'junit:junit:4.13.2'
+    }
+    minecraft "net.minecraftforge:forge:1.16.5-${targetForge}"
+    compileOnly 'de.maxhenkel.voicechat:voicechat-api:2.4.11'
+    annotationProcessor 'org.spongepowered:mixin:0.8.4:processor'
+}
+
+jar {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    manifest {
+        attributes([
+                "Specification-Title"     : "theunseen",
+                "Specification-Vendor"    : "theunseen",
+                "Specification-Version"   : "1",
+                "Implementation-Title"    : project.name,
+                "Implementation-Version"  : "${version}",
+                "Implementation-Vendor"   : "theunseen",
+                "MixinConfigs"            : "theunseen.mixins.json"
+        ])
+    }
+}
+
+jar.finalizedBy('reobfJar')

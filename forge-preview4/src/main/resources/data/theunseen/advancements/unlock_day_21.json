@@ -1,0 +1,23 @@
+{
+  "parent": "theunseen:survive_20_days",
+  "display": {
+    "icon": {
+      "item": "theunseen:the_nothing_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.theunseen.unlock_day_21.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.unlock_day_21.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "entered_day21": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+Parsed 233 Java units; syntax errors=0 (not type-checking)
+PASS baseline normal mode: age=0 actual=1 expected=1
+FAIL baseline normal mode: age=100 actual=101 expected=1
+FAIL baseline normal mode: age=1000 actual=1001 expected=1
+FAIL baseline enabled server, no player consent, synthetic decodes=1 events=1 expected=0

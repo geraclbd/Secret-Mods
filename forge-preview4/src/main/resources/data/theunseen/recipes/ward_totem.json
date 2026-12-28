@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "CLC",
+    "BLB"
+  ],
+  "key": {
+    "S": { "item": "minecraft:soul_torch" },
+    "C": { "item": "minecraft:crying_obsidian" },
+    "L": { "tag": "minecraft:logs" },
+    "B": { "item": "minecraft:polished_blackstone" }
+  },
+  "result": {
+    "item": "theunseen:ward_totem",
+    "count": 1
+  }
+}

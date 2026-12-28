@@ -1,0 +1,44 @@
+{
+  "parent": "theunseen:first_encounter",
+  "display": {
+    "icon": {
+      "item": "theunseen:other_you_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.theunseen.meet_other_you.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.meet_other_you.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "killed_other": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "theunseen:other_you"
+        }
+      }
+    },
+    "hurt_by_other": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "type": "theunseen:other_you"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "killed_other",
+      "hurt_by_other"
+    ]
+  ]
+}

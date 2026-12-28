@@ -1,0 +1,23 @@
+{
+  "parent": "theunseen:first_encounter",
+  "display": {
+    "icon": {
+      "item": "theunseen:sleepless_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.theunseen.survive_false_awakening.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.survive_false_awakening.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "woke_up": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

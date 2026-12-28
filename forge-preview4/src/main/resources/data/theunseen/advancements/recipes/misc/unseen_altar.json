@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "theunseen:unseen_altar"
+    ]
+  },
+  "criteria": {
+    "has_shadow_remnant": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "theunseen:shadow_remnant"
+          }
+        ]
+      }
+    },
+    "has_crying_obsidian": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "minecraft:crying_obsidian"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "theunseen:unseen_altar"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_shadow_remnant",
+      "has_crying_obsidian",
+      "has_the_recipe"
+    ]
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": { "min": 2, "max": 3 },
+      "entries": [
+        { "type": "minecraft:item", "weight": 3, "name": "theunseen:rock_salt", "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 6 } }] },
+        { "type": "minecraft:item", "weight": 2, "name": "minecraft:torch", "functions": [{ "function": "minecraft:set_count", "count": { "min": 4, "max": 10 } }] },
+        { "type": "minecraft:item", "weight": 2, "name": "minecraft:cooked_beef", "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }] },
+        { "type": "minecraft:item", "weight": 1, "name": "theunseen:luminous_bear_trap" }
+      ]
+    }
+  ]
+}

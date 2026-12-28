@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SFS",
+    "ENE",
+    "CFC"
+  ],
+  "key": {
+    "S": {
+      "item": "theunseen:shadow_remnant"
+    },
+    "F": {
+      "item": "theunseen:frenzied_claw"
+    },
+    "C": {
+      "item": "minecraft:crying_obsidian"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "result": {
+    "item": "theunseen:eye_of_horror_god",
+    "count": 1
+  }
+}

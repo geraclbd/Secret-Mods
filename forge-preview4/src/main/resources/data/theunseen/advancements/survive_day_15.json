@@ -1,0 +1,23 @@
+{
+  "parent": "theunseen:first_encounter",
+  "display": {
+    "icon": {
+      "item": "theunseen:ward_totem"
+    },
+    "title": {
+      "translate": "advancement.theunseen.survive_day_15.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.survive_day_15.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "survived_nightmare_day": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

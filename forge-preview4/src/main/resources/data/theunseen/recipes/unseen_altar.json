@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CRC",
+    "BOB",
+    "PPP"
+  ],
+  "key": {
+    "C": { "item": "minecraft:crying_obsidian" },
+    "R": { "item": "theunseen:shadow_remnant" },
+    "B": { "item": "minecraft:polished_blackstone_bricks" },
+    "O": { "item": "minecraft:obsidian" },
+    "P": { "item": "minecraft:polished_blackstone" }
+  },
+  "result": {
+    "item": "theunseen:unseen_altar",
+    "count": 1
+  }
+}

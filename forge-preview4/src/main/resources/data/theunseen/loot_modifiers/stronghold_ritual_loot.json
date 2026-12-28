@@ -1,0 +1,13 @@
+{
+  "type": "theunseen:add_horror_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/stronghold_library"
+    }
+  ],
+  "item": "minecraft:wither_rose",
+  "chance": 0.25,
+  "min_count": 1,
+  "max_count": 1
+}

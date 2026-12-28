@@ -1,0 +1,44 @@
+{
+  "parent": "theunseen:first_encounter",
+  "display": {
+    "icon": {
+      "item": "theunseen:faceless_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.theunseen.encounter_faceless.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.encounter_faceless.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "killed_faceless": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "theunseen:faceless"
+        }
+      }
+    },
+    "hurt_by_faceless": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "type": "theunseen:faceless"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "killed_faceless",
+      "hurt_by_faceless"
+    ]
+  ]
+}

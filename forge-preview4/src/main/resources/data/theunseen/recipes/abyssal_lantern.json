@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OSO",
+    "SLS",
+    "OHO"
+  ],
+  "key": {
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "S": {
+      "item": "theunseen:shadow_remnant"
+    },
+    "L": {
+      "item": "minecraft:soul_lantern"
+    },
+    "H": {
+      "item": "theunseen:abyssal_heart"
+    }
+  },
+  "result": {
+    "item": "theunseen:abyssal_lantern",
+    "count": 1
+  }
+}

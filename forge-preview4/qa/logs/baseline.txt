@@ -1,0 +1,44 @@
+theunseen-1.3.0-preview4-project.zip  a6dfd99ff2c184bfcf2d826cec18a818260acff55c373ed46921bc46e37d43ab
+PASS main compilation unit paths: 229 matching resources: 622
+theunseen-1.3.0-preview4.jar  287b70b28086265793816f074bb5f9cb38198bae58d86d6eb7e0479bd33aef32
+  classes by major: {52: 330} JSON: 276
+  versus preview4 changed: 0 added: 0 removed: 0
+  Changed init or network registry: []
+  ModConfig same
+  HorrorWorldData same
+  TwentyDayChronicleDirector same
+  UnseenVoicechatPlugin same
+  HorrorParkourManager same
+  Day21EndlessDirector same
+  outpost changed weights: {} new entries: []
+  armory changed weights: {} new entries: []
+  secret_lab changed weights: {} new entries: []
+  final_bunker changed weights: {} new entries: []
+theunseen-1.3.0-preview4-echo1.jar  d9d88685dd52cd0ad41529c1947314965b6286910e079af659b6ed142cba823f
+  classes by major: {52: 343} JSON: 276
+  versus preview4 changed: 86 added: 34 removed: 1
+  Changed init or network registry: []
+  ModConfig different
+  HorrorWorldData different
+  TwentyDayChronicleDirector different
+  UnseenVoicechatPlugin same
+  HorrorParkourManager same
+  Day21EndlessDirector same
+  outpost changed weights: {'theunseen:nightfall_mk1_helmet': [2, 1], 'theunseen:nightfall_mk1_chestplate': [2, 1]} new entries: ['theunseen:nightfall_mk1_boots', 'theunseen:nightfall_mk1_leggings']
+  armory changed weights: {'theunseen:nightfall_mk2_chestplate': [2, 1], 'theunseen:nightfall_mk2_leggings': [2, 1]} new entries: ['theunseen:nightfall_mk2_boots', 'theunseen:nightfall_mk2_helmet']
+  secret_lab changed weights: {'theunseen:nightfall_mk3_helmet': [2, 1], 'theunseen:nightfall_mk3_chestplate': [2, 1]} new entries: ['theunseen:nightfall_mk3_boots', 'theunseen:nightfall_mk3_leggings']
+  final_bunker changed weights: {} new entries: []
+theunseen-1.3.0-preview4-chorus1.jar  f0cc6e8374120c63967ce263c78e96a207170f1de00e94432062f2668c827f10
+  classes by major: {52: 346} JSON: 276
+  versus preview4 changed: 97 added: 37 removed: 1
+  Changed init or network registry: []
+  ModConfig different
+  HorrorWorldData different
+  TwentyDayChronicleDirector different
+  UnseenVoicechatPlugin same
+  HorrorParkourManager same
+  Day21EndlessDirector same
+  outpost changed weights: {'theunseen:nightfall_mk1_helmet': [2, 1], 'theunseen:nightfall_mk1_chestplate': [2, 1]} new entries: ['theunseen:nightfall_mk1_boots', 'theunseen:nightfall_mk1_leggings']
+  armory changed weights: {'theunseen:nightfall_mk2_chestplate': [2, 1], 'theunseen:nightfall_mk2_leggings': [2, 1]} new entries: ['theunseen:nightfall_mk2_boots', 'theunseen:nightfall_mk2_helmet']
+  secret_lab changed weights: {'theunseen:nightfall_mk3_helmet': [2, 1], 'theunseen:nightfall_mk3_chestplate': [2, 1]} new entries: ['theunseen:nightfall_mk3_boots', 'theunseen:nightfall_mk3_leggings']
+  final_bunker changed weights: {} new entries: []

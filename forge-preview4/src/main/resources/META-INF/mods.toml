@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="theunseen"
+version="${file.jarVersion}"
+displayName="The Unseen: 20 Days"
+logoFile="theunseen_logo.png"
+authors="TheUnseenDev"
+description='''
+The Unseen: 20 Days. A 20-day psychological and survival horror mod for Minecraft 1.16.5 Forge featuring The Unseen, Frenzied, The Crawler, The Mimic, The Watcher, Horror Director 2.0, Sanity, Horror Journal, 8 cursed structures, Nightmare Dimension 2.0, multiple endings, New Game+, and the 4-phase God of Horror finale.
+'''
+
+[[dependencies.theunseen]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36.2.39,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.theunseen]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="BOTH"

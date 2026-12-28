@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smithing",
+  "base": {
+    "item": "theunseen:nightfall_mk2_boots"
+  },
+  "addition": {
+    "item": "minecraft:netherite_ingot"
+  },
+  "result": {
+    "item": "theunseen:nightfall_mk3_boots",
+    "count": 1
+  }
+}

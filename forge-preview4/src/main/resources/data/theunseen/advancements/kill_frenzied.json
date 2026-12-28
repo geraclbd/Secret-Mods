@@ -1,0 +1,28 @@
+{
+  "parent": "theunseen:root",
+  "display": {
+    "icon": {
+      "item": "theunseen:frenzied_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.theunseen.kill_frenzied.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.kill_frenzied.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "killed_frenzied": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "theunseen:frenzied"
+        }
+      }
+    }
+  }
+}

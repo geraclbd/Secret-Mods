@@ -1,0 +1,48 @@
+{
+  "parent": "theunseen:first_encounter",
+  "display": {
+    "icon": {
+      "item": "theunseen:crawler_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.theunseen.encounter_crawler.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.encounter_crawler.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "killed_crawler": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "theunseen:crawler"
+        }
+      }
+    },
+    "hurt_by_crawler": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "type": "theunseen:crawler"
+          }
+        }
+      }
+    },
+    "sighted_crawler": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "killed_crawler",
+      "hurt_by_crawler",
+      "sighted_crawler"
+    ]
+  ]
+}

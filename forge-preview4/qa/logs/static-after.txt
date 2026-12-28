@@ -1,0 +1,49 @@
+PASS P0-00 metadata
+PASS P0-01 independent clock
+PASS P0-01 no direct daylight fallback
+PASS P0-01 pause at server tick
+PASS P0-02 no animal search or removal in server director
+PASS P0-02 bounded client effect and unload checks
+PASS P0-03 no restart of active arena
+PASS P0-03 only registered boss can trigger victory
+PASS P0-03 no secondary boss drop on a repeated callback
+PASS P0-03 command gate before mutation
+PASS P0-03 keep offline returns
+PASS P0-03 no cleanup in overworld
+PASS P0-05 fresh config + fallback + GUI reset
+PASS P0-05 gate before packet and after queue
+Parsed JSON sources: 283
+PASS P0-00 ru/en keys 722
+PASS P0-05 command translations
+PASS P0-04 direct chest paths 16/16
+Missing: []
+PASS P0-04 independent pool MK-1 (10 equiprobable weight slots)
+PASS P0-04 upgrade theunseen:nightfall_mk1_boots
+PASS P0-04 upgrade theunseen:nightfall_mk1_leggings
+PASS P0-04 independent pool MK-2 (10 equiprobable weight slots)
+PASS P0-04 upgrade theunseen:nightfall_mk2_boots
+PASS P0-04 upgrade theunseen:nightfall_mk2_helmet
+PASS P0-04 independent pool MK-3 (10 equiprobable weight slots)
+PASS P0-04 upgrade theunseen:nightfall_mk3_boots
+PASS P0-04 upgrade theunseen:nightfall_mk3_leggings
+PASS P0-04 original pools nightfall_armory
+PASS P0-04 original pools nightfall_command_center
+PASS P0-04 original pools nightfall_final_bunker
+PASS P0-04 original pools nightfall_outpost
+PASS P0-04 original pools nightfall_research_complex
+PASS P0-04 original pools nightfall_secret_lab
+PASS P0-04 original pools nightfall_supply_drop
+PASS P0-04 six reachable by smithing from iron and materials
+PASS P0-04 remnant source without chests
+Existing ITooltipFlag imports: 10
+PASS P0-00 no direct renderer imports in common packages
+PASS P0-00 stable init registry and game rules 264
+PASS P0-00 network 7 retained
+PASS P0-00 registered sounds listed
+PASS P0-00 referenced local OGG files present
+PASS P0-04 worldgen link outpost
+PASS P0-04 worldgen link armory
+PASS P0-04 worldgen link secret_lab
+PASS P0-04 worldgen link final_bunker
+PASS P0-00 no conflict markers
+Static failures: 0

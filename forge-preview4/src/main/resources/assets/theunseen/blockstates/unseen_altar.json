@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "activated=false": { "model": "theunseen:block/unseen_altar" },
+    "activated=true":  { "model": "theunseen:block/unseen_altar_activated" }
+  }
+}

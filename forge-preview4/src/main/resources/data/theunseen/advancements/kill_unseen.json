@@ -1,0 +1,28 @@
+{
+  "parent": "theunseen:first_encounter",
+  "display": {
+    "icon": {
+      "item": "theunseen:unseen_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.theunseen.kill_unseen.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.kill_unseen.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "killed_unseen": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "theunseen:unseen"
+        }
+      }
+    }
+  }
+}

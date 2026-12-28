@@ -1,0 +1,13 @@
+{
+  "type": "theunseen:add_horror_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/abandoned_mineshaft"
+    }
+  ],
+  "item": "minecraft:crying_obsidian",
+  "chance": 0.22,
+  "min_count": 1,
+  "max_count": 2
+}

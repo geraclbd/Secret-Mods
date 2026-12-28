@@ -1,0 +1,1136 @@
+{
+  "heartbeat": {
+    "subtitle": "subtitle.theunseen.heartbeat",
+    "sounds": [
+      {
+        "name": "theunseen:heartbeat",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "whisper": {
+    "sounds": [
+      {
+        "name": "theunseen:whisper_1",
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      {
+        "name": "theunseen:whisper_2",
+        "volume": 1.0,
+        "pitch": 0.96
+      },
+      {
+        "name": "theunseen:whisper_3",
+        "volume": 1.0,
+        "pitch": 1.04
+      }
+    ]
+  },
+  "screamer": {
+    "subtitle": "subtitle.theunseen.screamer",
+    "sounds": [
+      {
+        "name": "theunseen:screamer",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "god_roar": {
+    "subtitle": "subtitle.theunseen.god_roar",
+    "sounds": [
+      {
+        "name": "theunseen:god_roar_1",
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      {
+        "name": "theunseen:god_roar_2",
+        "volume": 1.0,
+        "pitch": 0.94
+      }
+    ]
+  },
+  "static_hit": {
+    "subtitle": "subtitle.theunseen.static_hit",
+    "sounds": [
+      {
+        "name": "theunseen:static_hit",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "footstep_anomaly": {
+    "sounds": [
+      {
+        "name": "theunseen:footstep_anomaly_1",
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      {
+        "name": "theunseen:footstep_anomaly_2",
+        "volume": 1.0,
+        "pitch": 0.95
+      },
+      {
+        "name": "theunseen:footstep_anomaly_3",
+        "volume": 1.0,
+        "pitch": 1.05
+      },
+      {
+        "name": "theunseen:footstep_anomaly_4",
+        "volume": 1.0,
+        "pitch": 0.92
+      }
+    ]
+  },
+  "frenzied_idle": {
+    "subtitle": "subtitle.theunseen.eerie_rustle",
+    "sounds": [
+      {
+        "name": "theunseen:frenzied_idle_1",
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      {
+        "name": "theunseen:frenzied_idle_2",
+        "volume": 1.0,
+        "pitch": 0.94
+      },
+      {
+        "name": "theunseen:frenzied_idle_3",
+        "volume": 1.0,
+        "pitch": 1.06
+      }
+    ]
+  },
+  "frenzied_shriek": {
+    "subtitle": "subtitle.theunseen.frenzied_shriek",
+    "sounds": [
+      {
+        "name": "theunseen:frenzied_shriek_1",
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      {
+        "name": "theunseen:frenzied_shriek_2",
+        "volume": 1.0,
+        "pitch": 0.96
+      },
+      {
+        "name": "theunseen:frenzied_shriek_3",
+        "volume": 1.0,
+        "pitch": 1.04
+      }
+    ]
+  },
+  "frenzied_dash": {
+    "subtitle": "subtitle.theunseen.frenzied_dash",
+    "sounds": [
+      {
+        "name": "theunseen:frenzied_dash",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "eye_activate": {
+    "subtitle": "subtitle.theunseen.eye_activate",
+    "sounds": [
+      {
+        "name": "theunseen:eye_activate",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "unseen_hurt": {
+    "subtitle": "subtitle.theunseen.unseen_hurt",
+    "sounds": [
+      {
+        "name": "theunseen:unseen_hurt",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "unseen_death": {
+    "subtitle": "subtitle.theunseen.unseen_death",
+    "sounds": [
+      {
+        "name": "theunseen:unseen_death",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "unseen_attack": {
+    "subtitle": "subtitle.theunseen.unseen_attack",
+    "sounds": [
+      {
+        "name": "theunseen:unseen_attack_1",
+        "volume": 1.0,
+        "pitch": 1.0
+      },
+      {
+        "name": "theunseen:unseen_attack_2",
+        "volume": 1.0,
+        "pitch": 0.95
+      },
+      {
+        "name": "theunseen:unseen_attack_3",
+        "volume": 1.0,
+        "pitch": 1.05
+      }
+    ]
+  },
+  "god_hurt": {
+    "subtitle": "subtitle.theunseen.god_hurt",
+    "sounds": [
+      {
+        "name": "theunseen:god_hurt",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "god_death": {
+    "subtitle": "subtitle.theunseen.god_death",
+    "sounds": [
+      {
+        "name": "theunseen:god_death",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "god_ambient": {
+    "sounds": [
+      {
+        "name": "theunseen:god_ambient",
+        "volume": 0.9,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "ambient_blood_moon": {
+    "sounds": [
+      {
+        "name": "theunseen:ambient_blood_moon",
+        "stream": true,
+        "volume": 0.75,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "ambient_eye_moon": {
+    "sounds": [
+      {
+        "name": "theunseen:ambient_eye_moon",
+        "stream": true,
+        "volume": 0.8,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "ambient_nightmare_realm": {
+    "sounds": [
+      {
+        "name": "theunseen:ambient_nightmare_realm",
+        "stream": true,
+        "volume": 0.85,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "ambient_deep_paranoia": {
+    "sounds": [
+      {
+        "name": "theunseen:ambient_deep_paranoia",
+        "stream": true,
+        "volume": 0.7,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "cursed_disc_day1": {
+    "subtitle": "subtitle.theunseen.cursed_disc",
+    "sounds": [
+      {
+        "name": "theunseen:cursed_disc_day1",
+        "stream": true,
+        "volume": 0.9,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "cursed_disc_mine": {
+    "subtitle": "subtitle.theunseen.cursed_disc",
+    "sounds": [
+      {
+        "name": "theunseen:cursed_disc_mine",
+        "stream": true,
+        "volume": 0.9,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "cursed_disc_day15": {
+    "subtitle": "subtitle.theunseen.cursed_disc",
+    "sounds": [
+      {
+        "name": "theunseen:cursed_disc_day15",
+        "stream": true,
+        "volume": 0.95,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "flashbang_blast": {
+    "subtitle": "subtitle.theunseen.flashbang_blast",
+    "sounds": [
+      {
+        "name": "theunseen:flashbang_blast",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "trap_snap": {
+    "subtitle": "subtitle.theunseen.trap_snap",
+    "sounds": [
+      {
+        "name": "theunseen:trap_snap",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "salt_burn": {
+    "subtitle": "subtitle.theunseen.salt_burn",
+    "sounds": [
+      {
+        "name": "theunseen:salt_burn",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "radio_static_1": {
+    "subtitle": "subtitle.theunseen.radio_static",
+    "sounds": [
+      {
+        "name": "theunseen:radio_static_1",
+        "volume": 0.75,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "radio_static_2": {
+    "subtitle": "subtitle.theunseen.radio_static",
+    "sounds": [
+      {
+        "name": "theunseen:radio_static_2",
+        "volume": 0.9,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "radio_static_3": {
+    "subtitle": "subtitle.theunseen.radio_static",
+    "sounds": [
+      {
+        "name": "theunseen:radio_static_3",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "crawler_idle": {
+    "subtitle": "subtitle.theunseen.eerie_rustle",
+    "sounds": [
+      {
+        "name": "theunseen:crawler_idle",
+        "volume": 0.9,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "crawler_crawl": {
+    "sounds": [
+      {
+        "name": "theunseen:crawler_crawl",
+        "volume": 0.85,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "crawler_ambush": {
+    "subtitle": "subtitle.theunseen.crawler_ambush",
+    "sounds": [
+      {
+        "name": "theunseen:crawler_ambush",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "crawler_hurt": {
+    "subtitle": "subtitle.theunseen.crawler_hurt",
+    "sounds": [
+      {
+        "name": "theunseen:crawler_hurt",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "crawler_death": {
+    "subtitle": "subtitle.theunseen.crawler_death",
+    "sounds": [
+      {
+        "name": "theunseen:crawler_death",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "mimic_lure": {
+    "sounds": [
+      {
+        "name": "theunseen:mimic_lure",
+        "volume": 0.85,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "mimic_reveal": {
+    "subtitle": "subtitle.theunseen.mimic_reveal",
+    "sounds": [
+      {
+        "name": "theunseen:mimic_reveal",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "mimic_hurt": {
+    "subtitle": "subtitle.theunseen.mimic_hurt",
+    "sounds": [
+      {
+        "name": "theunseen:mimic_hurt",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "mimic_death": {
+    "subtitle": "subtitle.theunseen.mimic_death",
+    "sounds": [
+      {
+        "name": "theunseen:mimic_death",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "watcher_appear": {
+    "sounds": [
+      {
+        "name": "theunseen:watcher_appear",
+        "volume": 0.85,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "watcher_stare": {
+    "subtitle": "subtitle.theunseen.watcher_stare",
+    "sounds": [
+      {
+        "name": "theunseen:watcher_stare",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "watcher_vanish": {
+    "sounds": [
+      {
+        "name": "theunseen:watcher_vanish",
+        "volume": 0.9,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "ambient_structure_creak": {
+    "sounds": [
+      {
+        "name": "theunseen:ambient_structure_creak",
+        "volume": 0.9,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "ambient_radio_tower": {
+    "sounds": [
+      {
+        "name": "theunseen:ambient_radio_tower",
+        "volume": 0.85,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "ritual_complete": {
+    "subtitle": "subtitle.theunseen.ritual_complete",
+    "sounds": [
+      {
+        "name": "theunseen:ritual_complete",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "journal_page": {
+    "sounds": [
+      {
+        "name": "theunseen:journal_page",
+        "volume": 0.85,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "music_pursuit": {
+    "sounds": [
+      {
+        "name": "theunseen:music_pursuit",
+        "stream": true,
+        "volume": 0.85,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "music_horror_god_boss": {
+    "sounds": [
+      {
+        "name": "theunseen:music_horror_god_boss",
+        "stream": true,
+        "volume": 0.9,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "faceless_breath": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.faceless_breath",
+    "sounds": [
+      "theunseen:faceless_breath"
+    ]
+  },
+  "faceless_creak": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.faceless_creak",
+    "sounds": [
+      "theunseen:faceless_creak"
+    ]
+  },
+  "faceless_step": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.faceless_step",
+    "sounds": [
+      "theunseen:faceless_step"
+    ]
+  },
+  "hollow_pickaxe": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.hollow_pickaxe",
+    "sounds": [
+      "theunseen:hollow_pickaxe"
+    ]
+  },
+  "hollow_idle": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.hollow_idle",
+    "sounds": [
+      "theunseen:hollow_idle"
+    ]
+  },
+  "hollow_attack": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.hollow_attack",
+    "sounds": [
+      "theunseen:hollow_attack"
+    ]
+  },
+  "smiling_whisper": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.smiling_whisper",
+    "sounds": [
+      "theunseen:smiling_whisper"
+    ]
+  },
+  "smiling_lunge": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.smiling_lunge",
+    "sounds": [
+      "theunseen:smiling_lunge"
+    ]
+  },
+  "ceiling_scrape": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.ceiling_scrape",
+    "sounds": [
+      "theunseen:ceiling_scrape"
+    ]
+  },
+  "ceiling_click": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.ceiling_click",
+    "sounds": [
+      "theunseen:ceiling_click"
+    ]
+  },
+  "ceiling_drop": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.ceiling_drop",
+    "sounds": [
+      "theunseen:ceiling_drop"
+    ]
+  },
+  "sleepless_twitch": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.sleepless_twitch",
+    "sounds": [
+      "theunseen:sleepless_twitch"
+    ]
+  },
+  "sleepless_awake": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.sleepless_awake",
+    "sounds": [
+      "theunseen:sleepless_awake"
+    ]
+  },
+  "rootborn_snap": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.rootborn_snap",
+    "sounds": [
+      "theunseen:rootborn_snap"
+    ]
+  },
+  "rootborn_creak": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.rootborn_creak",
+    "sounds": [
+      "theunseen:rootborn_creak"
+    ]
+  },
+  "thousand_eyes_hum": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.thousand_eyes_hum",
+    "sounds": [
+      "theunseen:thousand_eyes_hum"
+    ]
+  },
+  "thousand_eyes_blink": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.thousand_eyes_blink",
+    "sounds": [
+      "theunseen:thousand_eyes_blink"
+    ]
+  },
+  "error_glitch": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.error_glitch",
+    "sounds": [
+      "theunseen:error_glitch"
+    ]
+  },
+  "error_corrupt": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.error_corrupt",
+    "sounds": [
+      "theunseen:error_corrupt"
+    ]
+  },
+  "weeping_cry": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.weeping_cry",
+    "sounds": [
+      "theunseen:weeping_cry"
+    ]
+  },
+  "weeping_sob_stop": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.weeping_sob_stop",
+    "sounds": [
+      "theunseen:weeping_sob_stop"
+    ]
+  },
+  "colossus_horn": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.colossus_horn",
+    "sounds": [
+      "theunseen:colossus_horn"
+    ]
+  },
+  "colossus_step": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.colossus_step",
+    "sounds": [
+      "theunseen:colossus_step"
+    ]
+  },
+  "other_you_shift": {
+    "category": "hostile",
+    "subtitle": "subtitle.theunseen.other_you_shift",
+    "sounds": [
+      "theunseen:other_you_shift"
+    ]
+  },
+  "ambient_day21_void": {
+    "category": "ambient",
+    "subtitle": "subtitle.theunseen.ambient_day21_void",
+    "sounds": [
+      {
+        "name": "theunseen:ambient_day21_void",
+        "stream": true
+      }
+    ]
+  },
+  "music_nothing_boss": {
+    "category": "music",
+    "subtitle": "subtitle.theunseen.music_nothing_boss",
+    "sounds": [
+      {
+        "name": "theunseen:music_nothing_boss",
+        "stream": true
+      }
+    ]
+  },
+  "gun_pistol": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_pistol",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_shotgun": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_shotgun",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_rifle": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_rifle",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_smg": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_smg",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_sniper": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_sniper",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_lmg": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_lmg",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_oblivion": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_oblivion",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_voidbreaker": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_voidbreaker",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_suppressed": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_suppressed",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_reload": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_reload",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_dryfire": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_dryfire",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "grenade_pin": {
+    "sounds": [
+      {
+        "name": "theunseen:grenade_pin",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "grenade_frag": {
+    "sounds": [
+      {
+        "name": "theunseen:grenade_frag",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "grenade_flash": {
+    "sounds": [
+      {
+        "name": "theunseen:grenade_flash",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "grenade_emp": {
+    "sounds": [
+      {
+        "name": "theunseen:grenade_emp",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "detector_ping": {
+    "sounds": [
+      {
+        "name": "theunseen:detector_ping",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_nf9": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_nf9_1",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nf9_2",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nf9_3",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_nf12": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_nf12_1",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nf12_2",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nf12_3",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_nf74": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_nf74_1",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nf74_2",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nf74_3",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_nf416": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_nf416_1",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nf416_2",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nf416_3",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_nf90": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_nf90_1",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nf90_2",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nf90_3",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_nf308": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_nf308_1",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nf308_2",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nf308_3",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_nf249": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_nf249_1",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nf249_2",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nf249_3",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_nfx01": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_nfx01_1",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nfx01_2",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nfx01_3",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_nfx02": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_nfx02_1",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nfx02_2",
+        "volume": 1.0,
+        "stream": false
+      },
+      {
+        "name": "theunseen:gun_nfx02_3",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_reload_pistol": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_reload_pistol",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_reload_shotgun": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_reload_shotgun",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_reload_rifle": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_reload_rifle",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_reload_heavy": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_reload_heavy",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_reload_energy": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_reload_energy",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_reload_done": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_reload_done",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_mode_switch": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_mode_switch",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_inspect": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_inspect",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_bolt_cycle": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_bolt_cycle",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_jam": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_jam",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_impact_flesh": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_impact_flesh",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  },
+  "gun_impact_stone": {
+    "sounds": [
+      {
+        "name": "theunseen:gun_impact_stone",
+        "volume": 1.0,
+        "stream": false
+      }
+    ]
+  }
+}

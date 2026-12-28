@@ -1,0 +1,17 @@
+{
+  "loader": "forge:separate-perspective",
+  "base": {
+    "parent": "theunseen:item/eye_of_horror_god_3d"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "theunseen:item/eye_of_horror_god_2d"
+    },
+    "ground": {
+      "parent": "theunseen:item/eye_of_horror_god_2d"
+    },
+    "fixed": {
+      "parent": "theunseen:item/eye_of_horror_god_2d"
+    }
+  }
+}

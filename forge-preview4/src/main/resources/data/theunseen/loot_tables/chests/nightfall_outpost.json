@@ -1,0 +1,90 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "min": 3,
+        "max": 5
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nf9_guardian",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:ammo_standard",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 12,
+                "max": 28
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:grenade_frag",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:medkit",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nightfall_mk1_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nightfall_mk1_chestplate",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:paranormal_detector",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:tactical_radio",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nightfall_mk1_leggings",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nightfall_mk1_boots",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

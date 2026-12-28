@@ -1,0 +1,28 @@
+{
+  "parent": "theunseen:kill_frenzied",
+  "display": {
+    "icon": {
+      "item": "theunseen:horror_god_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.theunseen.kill_horror_god.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.kill_horror_god.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "killed_horror_god": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "theunseen:horror_god"
+        }
+      }
+    }
+  }
+}

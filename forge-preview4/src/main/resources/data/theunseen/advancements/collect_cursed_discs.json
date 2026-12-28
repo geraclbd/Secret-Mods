@@ -1,0 +1,50 @@
+{
+  "parent": "theunseen:first_encounter",
+  "display": {
+    "icon": {
+      "item": "theunseen:cursed_disc_day15"
+    },
+    "title": {
+      "translate": "advancement.theunseen.collect_cursed_discs.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.collect_cursed_discs.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "disc_day1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "theunseen:cursed_disc_day1"
+          }
+        ]
+      }
+    },
+    "disc_mine": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "theunseen:cursed_disc_mine"
+          }
+        ]
+      }
+    },
+    "disc_day15": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "theunseen:cursed_disc_day15"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": { "min": 2, "max": 4 },
+      "entries": [
+        { "type": "minecraft:item", "weight": 3, "name": "theunseen:shadow_remnant", "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } }] },
+        { "type": "minecraft:item", "weight": 2, "name": "theunseen:rock_salt", "functions": [{ "function": "minecraft:set_count", "count": { "min": 3, "max": 8 } }] },
+        { "type": "minecraft:item", "weight": 1, "name": "theunseen:ward_totem" },
+        { "type": "minecraft:item", "weight": 2, "name": "minecraft:gold_ingot", "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 4 } }] },
+        { "type": "minecraft:item", "weight": 1, "name": "theunseen:cursed_disc_day1" }
+      ]
+    }
+  ]
+}

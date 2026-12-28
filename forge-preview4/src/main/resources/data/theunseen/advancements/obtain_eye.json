@@ -1,0 +1,30 @@
+{
+  "parent": "theunseen:kill_horror_god",
+  "display": {
+    "icon": {
+      "item": "theunseen:eye_of_horror_god"
+    },
+    "title": {
+      "translate": "advancement.theunseen.obtain_eye.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.obtain_eye.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_eye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "theunseen:eye_of_horror_god"
+          }
+        ]
+      }
+    }
+  }
+}

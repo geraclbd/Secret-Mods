@@ -1,0 +1,61 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "min": 3,
+        "max": 6
+      },
+      "entries": [
+        { "type": "minecraft:item", "name": "minecraft:crying_obsidian", "weight": 12, "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 3 } }] },
+        { "type": "minecraft:item", "name": "minecraft:obsidian", "weight": 12, "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 4 } }] },
+        { "type": "minecraft:item", "name": "minecraft:bone", "weight": 14, "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 5 } }] },
+        { "type": "minecraft:item", "name": "minecraft:soul_lantern", "weight": 8, "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } }] },
+        { "type": "minecraft:item", "name": "minecraft:wither_rose", "weight": 6, "functions": [{ "function": "minecraft:set_count", "count": 1 }] },
+        { "type": "minecraft:item", "name": "minecraft:ender_eye", "weight": 5, "functions": [{ "function": "minecraft:set_count", "count": 1 }] },
+        { "type": "minecraft:item", "name": "theunseen:ward_totem", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": 1 }] },
+        { "type": "minecraft:item", "name": "theunseen:cursed_disc_day1", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": 1 }] },
+        { "type": "minecraft:item", "name": "theunseen:cursed_disc_mine", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": 1 }] },
+        { "type": "minecraft:item", "name": "theunseen:cursed_disc_day15", "weight": 2, "functions": [{ "function": "minecraft:set_count", "count": 1 }] }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Survivor's Journal: Day 14\",author:\"Unknown\",pages:['{\"text\":\"Day 14. Do not light the torches near the treeline. Every time I close a chest, the footsteps stop one block closer.\"}','{\"text\":\"If you find an altar of blackstone, bring the Eye. Until then, keep the Ward Totem between you and the dark.\"}']}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"The Totem Cracked\",author:\"Warden\",pages:['{\"text\":\"The Frenzied screamed in the taiga and slammed against our ward twice. One fissure ran straight through its painted eyes.\"}','{\"text\":\"Crying obsidian restores the seal. Never let the third crack open.\"}']}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Warning of the Eye Moon\",author:\"Unseen Witness\",pages:['{\"text\":\"On the tenth night the moon turns to blood. On the fifteenth, it opens its iris and stops pretending it cannot see you.\"}','{\"text\":\"When Day 20 arrives, look upward. Climb without falling. Shatter the three Hearts.\"}']}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.theunseen.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "theunseen.refmap.json",
+  "mixins": [
+    "ServerPlayerSleepMixin",
+    "HorrorPanicMixin"
+  ],
+  "client": [
+    "client.HitboxRenderMixin",
+    "client.DeathScreenAccessor",
+    "client.IngameMenuScreenAccessor",
+    "client.WorldLoadProgressScreenAccessor",
+    "client.ShaderGroupAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

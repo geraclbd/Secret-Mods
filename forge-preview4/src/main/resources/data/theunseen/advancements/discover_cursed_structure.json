@@ -1,0 +1,23 @@
+{
+  "parent": "theunseen:root",
+  "display": {
+    "icon": {
+      "item": "theunseen:horror_journal"
+    },
+    "title": {
+      "translate": "advancement.theunseen.discover_cursed_structure.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.discover_cursed_structure.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "found_structure": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

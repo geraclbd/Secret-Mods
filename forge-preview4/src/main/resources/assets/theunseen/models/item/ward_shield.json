@@ -1,0 +1,25 @@
+{
+  "loader": "forge:separate-perspective",
+  "base": {
+    "parent": "theunseen:item/ward_shield_3d"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "theunseen:item/ward_shield_2d"
+    },
+    "ground": {
+      "parent": "theunseen:item/ward_shield_2d"
+    },
+    "fixed": {
+      "parent": "theunseen:item/ward_shield_2d"
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "theunseen:item/ward_shield_blocking"
+    }
+  ]
+}

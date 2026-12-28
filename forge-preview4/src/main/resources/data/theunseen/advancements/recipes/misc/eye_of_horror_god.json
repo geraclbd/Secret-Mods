@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "theunseen:eye_of_horror_god"
+    ]
+  },
+  "criteria": {
+    "has_shadow_remnant": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "theunseen:shadow_remnant"
+          }
+        ]
+      }
+    },
+    "has_frenzied_claw": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "theunseen:frenzied_claw"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "theunseen:eye_of_horror_god"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_shadow_remnant",
+      "has_frenzied_claw",
+      "has_the_recipe"
+    ]
+  ]
+}

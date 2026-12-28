@@ -1,0 +1,23 @@
+{
+  "parent": "theunseen:survive_20_days",
+  "display": {
+    "icon": {
+      "item": "theunseen:eclipse_blade"
+    },
+    "title": {
+      "translate": "advancement.theunseen.ending_banishment.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.ending_banishment.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "banished": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

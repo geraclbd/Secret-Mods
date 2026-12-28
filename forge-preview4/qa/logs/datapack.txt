@@ -1,0 +1,2 @@
+PASS 12 entries, pack.mcmeta, 3 loot tables, 8 smithing recipes, CRC and content
+PASS merged preview4 + datapack: 16/16 chest references, original pools unchanged

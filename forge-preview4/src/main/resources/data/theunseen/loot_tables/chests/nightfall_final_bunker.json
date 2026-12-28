@@ -1,0 +1,104 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "min": 3,
+        "max": 5
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nfx02_voidbreaker",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nfx01_oblivion",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:ammo_anti_paranormal",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 16,
+                "max": 32
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:ammo_void_energy",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 12,
+                "max": 24
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:grenade_void",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:grenade_stasis",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:attach_anti_paranormal_amp",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nightfall_mk4_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nightfall_mk4_chestplate",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nightfall_mk4_leggings",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "theunseen:nightfall_mk4_boots",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

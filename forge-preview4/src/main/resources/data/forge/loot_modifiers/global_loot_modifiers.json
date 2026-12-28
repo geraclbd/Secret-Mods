@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "entries": [
+    "theunseen:mineshaft_ritual_loot",
+    "theunseen:mansion_eye_loot",
+    "theunseen:stronghold_ritual_loot",
+    "theunseen:dungeon_eye_loot",
+    "theunseen:dungeon_cursed_disc_day1",
+    "theunseen:mineshaft_cursed_disc_mine",
+    "theunseen:mansion_cursed_disc_day15"
+  ]
+}

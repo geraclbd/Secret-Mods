@@ -1,0 +1,13 @@
+{
+  "type": "theunseen:add_horror_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/woodland_mansion"
+    }
+  ],
+  "item": "theunseen:cursed_disc_day15",
+  "chance": 0.22,
+  "min_count": 1,
+  "max_count": 1
+}

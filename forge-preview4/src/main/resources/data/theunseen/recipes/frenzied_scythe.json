@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "FFI",
+    " SB",
+    "B  "
+  ],
+  "key": {
+    "F": {
+      "item": "theunseen:frenzied_claw"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "theunseen:shadow_remnant"
+    },
+    "B": {
+      "item": "minecraft:bone"
+    }
+  },
+  "result": {
+    "item": "theunseen:frenzied_scythe",
+    "count": 1
+  }
+}

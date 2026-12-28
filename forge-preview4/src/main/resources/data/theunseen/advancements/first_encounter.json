@@ -1,0 +1,23 @@
+{
+  "parent": "theunseen:root",
+  "display": {
+    "icon": {
+      "item": "theunseen:unseen_altar"
+    },
+    "title": {
+      "translate": "advancement.theunseen.first_encounter.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.first_encounter.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "seen_the_unseen": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

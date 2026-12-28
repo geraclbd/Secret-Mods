@@ -1,0 +1,30 @@
+{
+  "parent": "theunseen:kill_horror_god",
+  "display": {
+    "icon": {
+      "item": "theunseen:abyssal_lantern"
+    },
+    "title": {
+      "translate": "advancement.theunseen.craft_abyssal_lantern.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.craft_abyssal_lantern.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_lantern": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "theunseen:abyssal_lantern"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OEO",
+    " S "
+  ],
+  "key": {
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "S": {
+      "item": "theunseen:shadow_remnant"
+    }
+  },
+  "result": {
+    "item": "theunseen:ammo_void_energy",
+    "count": 8
+  }
+}

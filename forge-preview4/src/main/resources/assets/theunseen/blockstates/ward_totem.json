@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "integrity=3": { "model": "theunseen:block/ward_totem" },
+    "integrity=2": { "model": "theunseen:block/ward_totem_cracked" },
+    "integrity=1": { "model": "theunseen:block/ward_totem_critical" }
+  }
+}

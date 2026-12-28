@@ -1,0 +1,23 @@
+{
+  "parent": "theunseen:unlock_day_21",
+  "display": {
+    "icon": {
+      "item": "theunseen:abyssal_heart"
+    },
+    "title": {
+      "translate": "advancement.theunseen.ending_beyond_endless.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.ending_beyond_endless.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "defeated_nothing": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

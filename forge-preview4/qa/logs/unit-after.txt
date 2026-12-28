@@ -1,0 +1,58 @@
+Parsed 237 Java units; syntax errors=0 (not type-checking)
+PASS new campaign starts on day 1 at world age 0
+PASS same tick counted once at age 0
+PASS pause at age 0
+PASS resume without catch-up at age 0
+PASS clock rollback at age 0
+PASS double restart at age 0
+PASS new campaign starts on day 1 at world age 100
+PASS same tick counted once at age 100
+PASS pause at age 100
+PASS resume without catch-up at age 100
+PASS clock rollback at age 100
+PASS double restart at age 100
+PASS new campaign starts on day 1 at world age 1000
+PASS same tick counted once at age 1000
+PASS pause at age 1000
+PASS resume without catch-up at age 1000
+PASS clock rollback at age 1000
+PASS double restart at age 1000
+PASS v4 round trip day 12
+PASS journal and ending day 12
+PASS v4 round trip day 19
+PASS journal and ending day 19
+PASS contradictory markers quarantine
+PASS quarantine does not advance
+PASS explicit day selection survives restart
+PASS unverified old clock requires review
+PASS integer ceiling
+PASS negative clamp
+PASS fast mode day 1
+PASS fast mode day 8
+PASS fast mode day 15
+PASS fast mode day 18
+PASS fast mode day 20
+PASS initial phase
+PASS double start and forced day 21 blocked
+PASS only one claim by arena boss
+PASS arena claim survives restart
+PASS offline return pending
+PASS secret day prevents arena restart
+PASS secret boss chunk retained
+PASS secret boss UUID and single claim
+PASS completed day protected
+PASS NG+ with preserved journal
+PASS offline return preserved across NG+
+PASS only offline arena ticket remains
+PASS normal nightmare position distinct from arena
+PASS mixed saved phase cannot restore arena or claim trophy
+Campaign assertions: 47
+PASS six of eight eligible animals hidden. Pet and named animal visible
+PASS pause freezes effect. Tick 100 restores visibility
+PASS unload and reused entity ID do not hide replacement
+PASS dimension change and disconnect clear local mask
+PASS no consent, two players: no packet reads or decodes
+PASS revoked decoder closed, PCM cleared, queued event discarded after re-grant
+PASS consent isolated per connection and cleared on disconnect
+PASS no stale events after server opt-out or session shutdown
+PASS optional bridge without any voice API classes on test classpath

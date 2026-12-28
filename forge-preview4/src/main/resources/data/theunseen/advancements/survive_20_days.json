@@ -1,0 +1,23 @@
+{
+  "parent": "theunseen:survive_day_15",
+  "display": {
+    "icon": {
+      "item": "theunseen:eye_of_horror_god"
+    },
+    "title": {
+      "translate": "advancement.theunseen.survive_20_days.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.survive_20_days.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "day_20_reached": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

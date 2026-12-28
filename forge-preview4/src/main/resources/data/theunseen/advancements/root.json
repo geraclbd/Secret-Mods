@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "theunseen:eye_of_horror_god"
+    },
+    "title": {
+      "translate": "advancement.theunseen.root.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.root.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "minecraft:textures/block/polished_blackstone_bricks.png"
+  },
+  "criteria": {
+    "entered_cursed_world": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

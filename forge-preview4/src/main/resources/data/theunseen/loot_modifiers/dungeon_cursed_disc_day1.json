@@ -1,0 +1,13 @@
+{
+  "type": "theunseen:add_horror_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/simple_dungeon"
+    }
+  ],
+  "item": "theunseen:cursed_disc_day1",
+  "chance": 0.14,
+  "min_count": 1,
+  "max_count": 1
+}

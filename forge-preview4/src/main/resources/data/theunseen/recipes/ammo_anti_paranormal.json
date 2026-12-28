@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SPS",
+    " E "
+  ],
+  "key": {
+    "S": {
+      "item": "theunseen:shadow_remnant"
+    },
+    "P": {
+      "item": "minecraft:prismarine_crystals"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    }
+  },
+  "result": {
+    "item": "theunseen:ammo_anti_paranormal",
+    "count": 10
+  }
+}

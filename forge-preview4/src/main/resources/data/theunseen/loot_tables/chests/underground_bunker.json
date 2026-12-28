@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": { "min": 3, "max": 5 },
+      "entries": [
+        { "type": "minecraft:item", "weight": 3, "name": "minecraft:bread", "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 5 } }] },
+        { "type": "minecraft:item", "weight": 2, "name": "theunseen:luminous_bear_trap", "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } }] },
+        { "type": "minecraft:item", "weight": 2, "name": "minecraft:iron_ingot", "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 6 } }] },
+        { "type": "minecraft:item", "weight": 1, "name": "theunseen:anomaly_radio" },
+        { "type": "minecraft:item", "weight": 1, "name": "theunseen:cursed_disc_mine" }
+      ]
+    }
+  ]
+}

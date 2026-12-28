@@ -1,0 +1,23 @@
+{
+  "parent": "theunseen:survive_day_15",
+  "display": {
+    "icon": {
+      "item": "theunseen:colossus_spawn_egg"
+    },
+    "title": {
+      "translate": "advancement.theunseen.witness_colossus.title"
+    },
+    "description": {
+      "translate": "advancement.theunseen.witness_colossus.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "seen": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,588 @@
+{
+  "nightfall_armory": {
+    "pools": [
+      {
+        "entries": [
+          {
+            "name": "theunseen:nf74_hunter",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "name": "theunseen:nf12_reaper",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "name": "theunseen:nf90_phantom",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 36,
+                  "min": 16
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:ammo_armor_piercing",
+            "type": "minecraft:item",
+            "weight": 6
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 24,
+                  "min": 10
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:ammo_silver",
+            "type": "minecraft:item",
+            "weight": 4
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 4,
+                  "min": 2
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:grenade_flashbang",
+            "type": "minecraft:item",
+            "weight": 4
+          },
+          {
+            "name": "theunseen:attach_suppressor",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:attach_extended_mag",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:nightfall_mk2_chestplate",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:nightfall_mk2_leggings",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:tactical_backpack",
+            "type": "minecraft:item",
+            "weight": 2
+          }
+        ],
+        "rolls": {
+          "max": 5,
+          "min": 3
+        }
+      }
+    ],
+    "type": "minecraft:chest"
+  },
+  "nightfall_command_center": {
+    "pools": [
+      {
+        "entries": [
+          {
+            "name": "theunseen:nf249_cerberus",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:nf416_spectre",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 40,
+                  "min": 18
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:ammo_armor_piercing",
+            "type": "minecraft:item",
+            "weight": 5
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 4,
+                  "min": 2
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:grenade_smoke",
+            "type": "minecraft:item",
+            "weight": 4
+          },
+          {
+            "name": "theunseen:attach_scope",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "name": "theunseen:attach_laser",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "name": "theunseen:portable_radar",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "name": "theunseen:motion_sensor",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "name": "theunseen:protective_beacon",
+            "type": "minecraft:item",
+            "weight": 2
+          }
+        ],
+        "rolls": {
+          "max": 5,
+          "min": 3
+        }
+      }
+    ],
+    "type": "minecraft:chest"
+  },
+  "nightfall_final_bunker": {
+    "pools": [
+      {
+        "entries": [
+          {
+            "name": "theunseen:nfx02_voidbreaker",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:nfx01_oblivion",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 32,
+                  "min": 16
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:ammo_anti_paranormal",
+            "type": "minecraft:item",
+            "weight": 6
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 24,
+                  "min": 12
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:ammo_void_energy",
+            "type": "minecraft:item",
+            "weight": 5
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 3,
+                  "min": 1
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:grenade_void",
+            "type": "minecraft:item",
+            "weight": 4
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 3,
+                  "min": 1
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:grenade_stasis",
+            "type": "minecraft:item",
+            "weight": 4
+          },
+          {
+            "name": "theunseen:attach_anti_paranormal_amp",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:nightfall_mk4_helmet",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:nightfall_mk4_chestplate",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:nightfall_mk4_leggings",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:nightfall_mk4_boots",
+            "type": "minecraft:item",
+            "weight": 2
+          }
+        ],
+        "rolls": {
+          "max": 5,
+          "min": 3
+        }
+      }
+    ],
+    "type": "minecraft:chest"
+  },
+  "nightfall_outpost": {
+    "pools": [
+      {
+        "entries": [
+          {
+            "name": "theunseen:nf9_guardian",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 28,
+                  "min": 12
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:ammo_standard",
+            "type": "minecraft:item",
+            "weight": 6
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 3,
+                  "min": 1
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:grenade_frag",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "name": "theunseen:medkit",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "name": "theunseen:nightfall_mk1_helmet",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:nightfall_mk1_chestplate",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:paranormal_detector",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:tactical_radio",
+            "type": "minecraft:item",
+            "weight": 2
+          }
+        ],
+        "rolls": {
+          "max": 5,
+          "min": 3
+        }
+      }
+    ],
+    "type": "minecraft:chest"
+  },
+  "nightfall_research_complex": {
+    "pools": [
+      {
+        "entries": [
+          {
+            "name": "theunseen:nf416_spectre",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 32,
+                  "min": 16
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:ammo_ultraviolet",
+            "type": "minecraft:item",
+            "weight": 6
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 3,
+                  "min": 1
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:grenade_uv",
+            "type": "minecraft:item",
+            "weight": 4
+          },
+          {
+            "name": "theunseen:uv_flashlight",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "name": "theunseen:entity_scanner",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "name": "theunseen:attach_reflex",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:night_vision_goggles",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:gas_mask",
+            "type": "minecraft:item",
+            "weight": 2
+          }
+        ],
+        "rolls": {
+          "max": 5,
+          "min": 3
+        }
+      }
+    ],
+    "type": "minecraft:chest"
+  },
+  "nightfall_secret_lab": {
+    "pools": [
+      {
+        "entries": [
+          {
+            "name": "theunseen:nfx01_oblivion",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:nf308_sentinel",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 32,
+                  "min": 16
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:ammo_energy",
+            "type": "minecraft:item",
+            "weight": 5
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 28,
+                  "min": 12
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:ammo_emp",
+            "type": "minecraft:item",
+            "weight": 5
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 4,
+                  "min": 2
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:grenade_emp",
+            "type": "minecraft:item",
+            "weight": 4
+          },
+          {
+            "name": "theunseen:attach_energy_module",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:nightfall_mk3_helmet",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:nightfall_mk3_chestplate",
+            "type": "minecraft:item",
+            "weight": 2
+          },
+          {
+            "name": "theunseen:thermal_visor",
+            "type": "minecraft:item",
+            "weight": 2
+          }
+        ],
+        "rolls": {
+          "max": 5,
+          "min": 3
+        }
+      }
+    ],
+    "type": "minecraft:chest"
+  },
+  "nightfall_supply_drop": {
+    "pools": [
+      {
+        "entries": [
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 32,
+                  "min": 16
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:ammo_standard",
+            "type": "minecraft:item",
+            "weight": 6
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 20,
+                  "min": 8
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:ammo_ultraviolet",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "name": "theunseen:medkit",
+            "type": "minecraft:item",
+            "weight": 4
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 2,
+                  "min": 1
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:grenade_frag",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "functions": [
+              {
+                "count": {
+                  "max": 2,
+                  "min": 1
+                },
+                "function": "minecraft:set_count"
+              }
+            ],
+            "name": "theunseen:grenade_flashbang",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "name": "theunseen:tactical_flashlight",
+            "type": "minecraft:item",
+            "weight": 3
+          },
+          {
+            "name": "theunseen:protective_goggles",
+            "type": "minecraft:item",
+            "weight": 2
+          }
+        ],
+        "rolls": {
+          "max": 5,
+          "min": 3
+        }
+      }
+    ],
+    "type": "minecraft:chest"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "theunseen:frenzied_scythe"
+    ]
+  },
+  "criteria": {
+    "has_frenzied_claw": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "theunseen:frenzied_claw"
+          }
+        ]
+      }
+    },
+    "has_shadow_remnant": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "theunseen:shadow_remnant"
+          }
+        ]
+      }
+    },
+    "has_bone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "minecraft:bone"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "theunseen:frenzied_scythe"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_frenzied_claw",
+      "has_shadow_remnant",
+      "has_bone",
+      "has_the_recipe"
+    ]
+  ]
+}

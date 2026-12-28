@@ -1,0 +1,54 @@
+{
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "theunseen:abyssal_lantern"
+    ]
+  },
+  "criteria": {
+    "has_abyssal_heart": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "theunseen:abyssal_heart"
+          }
+        ]
+      }
+    },
+    "has_shadow_remnant": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "theunseen:shadow_remnant"
+          }
+        ]
+      }
+    },
+    "has_soul_lantern": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "minecraft:soul_lantern"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "theunseen:abyssal_lantern"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_abyssal_heart",
+      "has_shadow_remnant",
+      "has_soul_lantern",
+      "has_the_recipe"
+    ]
+  ]
+}

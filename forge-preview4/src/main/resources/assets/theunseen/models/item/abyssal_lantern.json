@@ -1,0 +1,17 @@
+{
+  "loader": "forge:separate-perspective",
+  "base": {
+    "parent": "theunseen:item/abyssal_lantern_3d"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "theunseen:item/abyssal_lantern_2d"
+    },
+    "ground": {
+      "parent": "theunseen:item/abyssal_lantern_2d"
+    },
+    "fixed": {
+      "parent": "theunseen:item/abyssal_lantern_2d"
+    }
+  }
+}

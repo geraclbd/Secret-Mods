@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top",
+  "textures": {
+    "bottom": "theunseen:block/reinforced_runic_door_bottom",
+    "top": "theunseen:block/reinforced_runic_door_top"
+  }
+}
